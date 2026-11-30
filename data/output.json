@@ -1,14 +1,16 @@
 {
   "meta": {
     "project": "cyber-exposure-map",
-    "generated": "2026-11-29T20:58:16.055559+00:00",
-    "mode": "live",
+    "generated": "2026-11-30T09:05:37.015189+00:00",
+    "mode": "partial",
     "sources": [
       "cisa_catalog",
       "epss_frontier",
       "news_articles"
     ],
-    "source_notes": [],
+    "source_notes": [
+      "news_articles unavailable; retained a validated snapshot less than 72 hours old."
+    ],
     "version": "2.0.0"
   },
   "stats": [
@@ -35677,10 +35679,10 @@
   "timeseries": [],
   "llm_summary": "",
   "early_warning": {
-    "issued_at": "2026-11-29T20:58:16.055619+00:00",
+    "issued_at": "2026-11-30T09:05:37.015248+00:00",
     "horizon": "next 30 days",
     "classification": "global-exploitation-pressure-not-organisation-breach-probability",
-    "score": 71.1,
+    "score": 70.7,
     "level": "ELEVATED",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -35689,13 +35691,13 @@
         "id": "kev_addition_pressure",
         "label": "CISA exploited-vulnerability burst",
         "available": true,
-        "score": 91.8,
+        "score": 90.9,
         "catalog_count": 1808,
-        "recent_7d_count": 18,
-        "prior_7d_count": 9,
+        "recent_7d_count": 16,
+        "prior_7d_count": 11,
         "baseline_weeks": 26,
-        "baseline_weekly_median": 6.5,
-        "anomaly_z": 3.1,
+        "baseline_weekly_median": 7.0,
+        "anomaly_z": 3.04,
         "ransomware_known_7d": 0,
         "due_within_7d": 3,
         "catalog_version": "2026.11.27",
@@ -36154,7 +36156,7 @@
       {
         "id": "kev_addition_pressure",
         "title": "CISA exploited-vulnerability burst",
-        "score": 91.8,
+        "score": 90.9,
         "level": "SEVERE",
         "why": "CISA additions are elevated against the previous 26 weekly windows."
       },
@@ -36174,16 +36176,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-09-27T12:30:53.202537+00:00",
-        "score": 56.3,
-        "level": "ELEVATED",
-        "components": {
-          "kev_addition_pressure": 66.2,
-          "epss_frontier_momentum": 25.3,
-          "exploit_narrative_pressure": 64.0
-        }
-      },
       {
         "timestamp": "2026-09-27T17:19:43.364157+00:00",
         "score": 56.6,
@@ -37970,6 +37962,16 @@
         "level": "ELEVATED",
         "components": {
           "kev_addition_pressure": 91.8,
+          "epss_frontier_momentum": 58.1,
+          "exploit_narrative_pressure": 36.0
+        }
+      },
+      {
+        "timestamp": "2026-11-30T09:05:37.015248+00:00",
+        "score": 70.7,
+        "level": "ELEVATED",
+        "components": {
+          "kev_addition_pressure": 90.9,
           "epss_frontier_momentum": 58.1,
           "exploit_narrative_pressure": 36.0
         }
