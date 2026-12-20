@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "cyber-exposure-map",
-    "generated": "2026-12-20T12:54:44.951955+00:00",
+    "generated": "2026-12-20T21:57:40.711015+00:00",
     "mode": "live",
     "sources": [
       "cisa_catalog",
@@ -19,7 +19,7 @@
     },
     {
       "label": "News Domains",
-      "value": "28",
+      "value": "30",
       "delta": "deduplicated"
     },
     {
@@ -29610,14 +29610,19 @@
     },
     "epss_frontier": {
       "threshold": 0.1,
-      "total_above_threshold": 17950,
+      "total_above_threshold": 17949,
       "rows": [
         {
           "cve": "CVE-2021-45105",
           "epss": "0.999990000",
           "percentile": "0.999900000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99999000",
+              "percentile": "0.99990000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99999000",
               "percentile": "0.99990000",
@@ -29762,11 +29767,6 @@
               "epss": "0.99999000",
               "percentile": "0.99991000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99999000",
-              "percentile": "0.99991000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -29774,8 +29774,13 @@
           "cve": "CVE-2014-3566",
           "epss": "0.999990000",
           "percentile": "1.000000000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99999000",
+              "percentile": "1.00000000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99999000",
               "percentile": "1.00000000",
@@ -29920,11 +29925,6 @@
               "epss": "0.99999000",
               "percentile": "1.00000000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99999000",
-              "percentile": "1.00000000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -29932,8 +29932,13 @@
           "cve": "CVE-2023-50387",
           "epss": "0.999900000",
           "percentile": "0.999840000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99990000",
+              "percentile": "0.99984000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99990000",
               "percentile": "0.99984000",
@@ -30078,11 +30083,6 @@
               "epss": "0.99990000",
               "percentile": "0.99985000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99990000",
-              "percentile": "0.99985000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -30090,8 +30090,13 @@
           "cve": "CVE-2012-1459",
           "epss": "0.999800000",
           "percentile": "0.999800000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99980000",
+              "percentile": "0.99980000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99980000",
               "percentile": "0.99980000",
@@ -30236,11 +30241,6 @@
               "epss": "0.99980000",
               "percentile": "0.99981000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99980000",
-              "percentile": "0.99980000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -30248,8 +30248,13 @@
           "cve": "CVE-2012-1443",
           "epss": "0.999800000",
           "percentile": "0.999800000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99980000",
+              "percentile": "0.99980000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99980000",
               "percentile": "0.99980000",
@@ -30394,20 +30399,20 @@
               "epss": "0.99980000",
               "percentile": "0.99981000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99980000",
-              "percentile": "0.99981000",
-              "date": "2026-11-19"
             }
           ]
         },
         {
           "cve": "CVE-2015-7297",
           "epss": "0.999740000",
-          "percentile": "0.999770000",
-          "date": "2026-12-19",
+          "percentile": "0.999780000",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99974000",
+              "percentile": "0.99977000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99974000",
               "percentile": "0.99977000",
@@ -30552,11 +30557,6 @@
               "epss": "0.99967000",
               "percentile": "0.99977000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99967000",
-              "percentile": "0.99977000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -30564,8 +30564,13 @@
           "cve": "CVE-2014-3704",
           "epss": "0.999740000",
           "percentile": "0.999770000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99974000",
+              "percentile": "0.99977000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99974000",
               "percentile": "0.99977000",
@@ -30710,11 +30715,6 @@
               "epss": "0.99974000",
               "percentile": "0.99979000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99974000",
-              "percentile": "0.99978000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -30722,8 +30722,13 @@
           "cve": "CVE-2014-0195",
           "epss": "0.999640000",
           "percentile": "0.999750000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99964000",
+              "percentile": "0.99975000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99964000",
               "percentile": "0.99975000",
@@ -30868,11 +30873,6 @@
               "epss": "0.99964000",
               "percentile": "0.99976000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99964000",
-              "percentile": "0.99976000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -30880,8 +30880,13 @@
           "cve": "CVE-2022-42889",
           "epss": "0.999310000",
           "percentile": "0.999710000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99931000",
+              "percentile": "0.99971000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99931000",
               "percentile": "0.99971000",
@@ -31026,11 +31031,6 @@
               "epss": "0.99931000",
               "percentile": "0.99971000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99931000",
-              "percentile": "0.99970000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -31038,8 +31038,13 @@
           "cve": "CVE-2019-0232",
           "epss": "0.999230000",
           "percentile": "0.999700000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99923000",
+              "percentile": "0.99970000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99923000",
               "percentile": "0.99970000",
@@ -31184,11 +31189,6 @@
               "epss": "0.99923000",
               "percentile": "0.99970000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99923000",
-              "percentile": "0.99970000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -31196,8 +31196,13 @@
           "cve": "CVE-2017-9100",
           "epss": "0.999080000",
           "percentile": "0.999680000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99908000",
+              "percentile": "0.99968000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99908000",
               "percentile": "0.99968000",
@@ -31342,11 +31347,6 @@
               "epss": "0.85453000",
               "percentile": "0.99727000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.85453000",
-              "percentile": "0.99726000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -31354,8 +31354,13 @@
           "cve": "CVE-2012-1456",
           "epss": "0.999080000",
           "percentile": "0.999680000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99908000",
+              "percentile": "0.99968000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99908000",
               "percentile": "0.99968000",
@@ -31500,20 +31505,20 @@
               "epss": "0.99908000",
               "percentile": "0.99968000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99908000",
-              "percentile": "0.99967000",
-              "date": "2026-11-19"
             }
           ]
         },
         {
           "cve": "CVE-2024-29826",
           "epss": "0.998770000",
-          "percentile": "0.999640000",
-          "date": "2026-12-19",
+          "percentile": "0.999650000",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99877000",
+              "percentile": "0.99964000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99877000",
               "percentile": "0.99964000",
@@ -31658,20 +31663,20 @@
               "epss": "0.99877000",
               "percentile": "0.99965000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99877000",
-              "percentile": "0.99965000",
-              "date": "2026-11-19"
             }
           ]
         },
         {
           "cve": "CVE-2024-29825",
           "epss": "0.998770000",
-          "percentile": "0.999650000",
-          "date": "2026-12-19",
+          "percentile": "0.999640000",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99877000",
+              "percentile": "0.99965000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99877000",
               "percentile": "0.99964000",
@@ -31816,11 +31821,6 @@
               "epss": "0.99877000",
               "percentile": "0.99965000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99877000",
-              "percentile": "0.99965000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -31828,8 +31828,13 @@
           "cve": "CVE-2024-29823",
           "epss": "0.998600000",
           "percentile": "0.999620000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99860000",
+              "percentile": "0.99962000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99860000",
               "percentile": "0.99962000",
@@ -31974,11 +31979,6 @@
               "epss": "0.99860000",
               "percentile": "0.99962000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99860000",
-              "percentile": "0.99962000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -31986,8 +31986,13 @@
           "cve": "CVE-2015-4000",
           "epss": "0.998600000",
           "percentile": "0.999620000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99860000",
+              "percentile": "0.99962000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99860000",
               "percentile": "0.99962000",
@@ -32132,11 +32137,6 @@
               "epss": "0.99860000",
               "percentile": "0.99962000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99860000",
-              "percentile": "0.99962000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -32144,8 +32144,13 @@
           "cve": "CVE-2020-13379",
           "epss": "0.998560000",
           "percentile": "0.999620000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99856000",
+              "percentile": "0.99962000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99856000",
               "percentile": "0.99961000",
@@ -32290,20 +32295,20 @@
               "epss": "0.99856000",
               "percentile": "0.99962000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99856000",
-              "percentile": "0.99962000",
-              "date": "2026-11-19"
             }
           ]
         },
         {
           "cve": "CVE-2025-53771",
           "epss": "0.998310000",
-          "percentile": "0.999610000",
-          "date": "2026-12-19",
+          "percentile": "0.999600000",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99831000",
+              "percentile": "0.99961000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99831000",
               "percentile": "0.99961000",
@@ -32448,11 +32453,6 @@
               "epss": "0.99890000",
               "percentile": "0.99966000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99890000",
-              "percentile": "0.99966000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -32460,8 +32460,13 @@
           "cve": "CVE-2017-8917",
           "epss": "0.998260000",
           "percentile": "0.999600000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99826000",
+              "percentile": "0.99960000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99826000",
               "percentile": "0.99960000",
@@ -32606,11 +32611,6 @@
               "epss": "0.99826000",
               "percentile": "0.99961000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99826000",
-              "percentile": "0.99960000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -32618,8 +32618,13 @@
           "cve": "CVE-2012-1457",
           "epss": "0.998080000",
           "percentile": "0.999590000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99808000",
+              "percentile": "0.99959000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99808000",
               "percentile": "0.99959000",
@@ -32764,20 +32769,20 @@
               "epss": "0.99808000",
               "percentile": "0.99959000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99808000",
-              "percentile": "0.99958000",
-              "date": "2026-11-19"
             }
           ]
         },
         {
           "cve": "CVE-2022-39952",
           "epss": "0.998000000",
-          "percentile": "0.999580000",
-          "date": "2026-12-19",
+          "percentile": "0.999570000",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99800000",
+              "percentile": "0.99958000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99800000",
               "percentile": "0.99957000",
@@ -32922,11 +32927,6 @@
               "epss": "0.99800000",
               "percentile": "0.99958000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99800000",
-              "percentile": "0.99958000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -32934,8 +32934,13 @@
           "cve": "CVE-2017-12635",
           "epss": "0.997870000",
           "percentile": "0.999560000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99787000",
+              "percentile": "0.99956000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99787000",
               "percentile": "0.99956000",
@@ -33080,11 +33085,6 @@
               "epss": "0.99838000",
               "percentile": "0.99961000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99838000",
-              "percentile": "0.99961000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -33092,8 +33092,13 @@
           "cve": "CVE-2023-38646",
           "epss": "0.997800000",
           "percentile": "0.999550000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99780000",
+              "percentile": "0.99955000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99780000",
               "percentile": "0.99955000",
@@ -33238,11 +33243,6 @@
               "epss": "0.99478000",
               "percentile": "0.99944000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99478000",
-              "percentile": "0.99944000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -33250,8 +33250,13 @@
           "cve": "CVE-2008-2938",
           "epss": "0.997080000",
           "percentile": "0.999510000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99708000",
+              "percentile": "0.99951000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99708000",
               "percentile": "0.99951000",
@@ -33396,11 +33401,6 @@
               "epss": "0.99708000",
               "percentile": "0.99952000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99708000",
-              "percentile": "0.99952000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -33408,8 +33408,13 @@
           "cve": "CVE-2016-2183",
           "epss": "0.996960000",
           "percentile": "0.999510000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99696000",
+              "percentile": "0.99951000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99696000",
               "percentile": "0.99951000",
@@ -33554,11 +33559,6 @@
               "epss": "0.94697000",
               "percentile": "0.99860000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.94697000",
-              "percentile": "0.99859000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -33566,8 +33566,13 @@
           "cve": "CVE-2020-14181",
           "epss": "0.996860000",
           "percentile": "0.999500000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99686000",
+              "percentile": "0.99950000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99686000",
               "percentile": "0.99950000",
@@ -33712,11 +33717,6 @@
               "epss": "0.99686000",
               "percentile": "0.99951000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99686000",
-              "percentile": "0.99951000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -33724,8 +33724,13 @@
           "cve": "CVE-2023-27372",
           "epss": "0.996820000",
           "percentile": "0.999500000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99682000",
+              "percentile": "0.99950000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99682000",
               "percentile": "0.99950000",
@@ -33870,11 +33875,6 @@
               "epss": "0.99682000",
               "percentile": "0.99951000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99682000",
-              "percentile": "0.99951000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -33882,8 +33882,13 @@
           "cve": "CVE-2020-10220",
           "epss": "0.996660000",
           "percentile": "0.999490000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99666000",
+              "percentile": "0.99949000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99666000",
               "percentile": "0.99949000",
@@ -34028,20 +34033,20 @@
               "epss": "0.99697000",
               "percentile": "0.99952000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99697000",
-              "percentile": "0.99951000",
-              "date": "2026-11-19"
             }
           ]
         },
         {
           "cve": "CVE-2022-37061",
           "epss": "0.996270000",
-          "percentile": "0.999490000",
-          "date": "2026-12-19",
+          "percentile": "0.999480000",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99627000",
+              "percentile": "0.99949000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99627000",
               "percentile": "0.99948000",
@@ -34186,11 +34191,6 @@
               "epss": "0.99627000",
               "percentile": "0.99949000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99627000",
-              "percentile": "0.99949000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -34198,8 +34198,13 @@
           "cve": "CVE-2012-1446",
           "epss": "0.996190000",
           "percentile": "0.999480000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99619000",
+              "percentile": "0.99948000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99619000",
               "percentile": "0.99948000",
@@ -34344,11 +34349,6 @@
               "epss": "0.99619000",
               "percentile": "0.99949000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99619000",
-              "percentile": "0.99948000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -34356,8 +34356,13 @@
           "cve": "CVE-2020-16040",
           "epss": "0.995950000",
           "percentile": "0.999470000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99595000",
+              "percentile": "0.99947000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99595000",
               "percentile": "0.99947000",
@@ -34502,11 +34507,6 @@
               "epss": "0.99595000",
               "percentile": "0.99948000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99595000",
-              "percentile": "0.99947000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -34514,8 +34514,13 @@
           "cve": "CVE-2012-1431",
           "epss": "0.995420000",
           "percentile": "0.999460000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99542000",
+              "percentile": "0.99946000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99542000",
               "percentile": "0.99946000",
@@ -34660,11 +34665,6 @@
               "epss": "0.99542000",
               "percentile": "0.99947000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99542000",
-              "percentile": "0.99946000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -34672,8 +34672,13 @@
           "cve": "CVE-2012-1430",
           "epss": "0.995420000",
           "percentile": "0.999460000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99542000",
+              "percentile": "0.99946000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99542000",
               "percentile": "0.99946000",
@@ -34818,11 +34823,6 @@
               "epss": "0.99542000",
               "percentile": "0.99947000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99542000",
-              "percentile": "0.99946000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -34830,8 +34830,13 @@
           "cve": "CVE-2024-6387",
           "epss": "0.995060000",
           "percentile": "0.999450000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99506000",
+              "percentile": "0.99945000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99506000",
               "percentile": "0.99945000",
@@ -34976,11 +34981,6 @@
               "epss": "0.99506000",
               "percentile": "0.99946000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99506000",
-              "percentile": "0.99945000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -34988,8 +34988,13 @@
           "cve": "CVE-2022-1471",
           "epss": "0.994980000",
           "percentile": "0.999450000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99498000",
+              "percentile": "0.99945000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99498000",
               "percentile": "0.99945000",
@@ -35134,11 +35139,6 @@
               "epss": "0.99501000",
               "percentile": "0.99946000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99501000",
-              "percentile": "0.99945000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -35146,8 +35146,13 @@
           "cve": "CVE-2017-1000028",
           "epss": "0.994830000",
           "percentile": "0.999440000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99483000",
+              "percentile": "0.99944000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99483000",
               "percentile": "0.99944000",
@@ -35292,20 +35297,20 @@
               "epss": "0.99479000",
               "percentile": "0.99944000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99479000",
-              "percentile": "0.99944000",
-              "date": "2026-11-19"
             }
           ]
         },
         {
           "cve": "CVE-2023-37679",
           "epss": "0.994340000",
-          "percentile": "0.999420000",
-          "date": "2026-12-19",
+          "percentile": "0.999430000",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99434000",
+              "percentile": "0.99942000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99434000",
               "percentile": "0.99942000",
@@ -35450,11 +35455,6 @@
               "epss": "0.99434000",
               "percentile": "0.99943000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99434000",
-              "percentile": "0.99943000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -35462,11 +35462,16 @@
           "cve": "CVE-2026-43284",
           "epss": "0.994150000",
           "percentile": "0.999420000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
             {
-              "epss": "0.992650000",
-              "percentile": "0.999380000",
+              "epss": "0.994150000",
+              "percentile": "0.999420000",
+              "date": "2026-12-19"
+            },
+            {
+              "epss": "0.99265000",
+              "percentile": "0.99938000",
               "date": "2026-12-18"
             },
             {
@@ -35608,11 +35613,6 @@
               "epss": "0.99224000",
               "percentile": "0.99936000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99224000",
-              "percentile": "0.99936000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -35620,8 +35620,13 @@
           "cve": "CVE-2023-32560",
           "epss": "0.994010000",
           "percentile": "0.999420000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99401000",
+              "percentile": "0.99942000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99401000",
               "percentile": "0.99942000",
@@ -35766,11 +35771,6 @@
               "epss": "0.99401000",
               "percentile": "0.99942000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99401000",
-              "percentile": "0.99942000",
-              "date": "2026-11-19"
             }
           ]
         },
@@ -35778,8 +35778,13 @@
           "cve": "CVE-2014-0094",
           "epss": "0.993880000",
           "percentile": "0.999410000",
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "time_series": [
+            {
+              "epss": "0.99388000",
+              "percentile": "0.99941000",
+              "date": "2026-12-19"
+            },
             {
               "epss": "0.99388000",
               "percentile": "0.99941000",
@@ -35924,11 +35929,6 @@
               "epss": "0.99388000",
               "percentile": "0.99941000",
               "date": "2026-11-20"
-            },
-            {
-              "epss": "0.99388000",
-              "percentile": "0.99940000",
-              "date": "2026-11-19"
             }
           ]
         }
@@ -35964,6 +35964,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "ReEmployCT Cyberattack Recovery",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
+        "domain": "ct.gov-connecticutsofficialstatewebsite.gov",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261219T080000Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY05WaXA3YkJTQzNXOTZPempXb0JOUldqRVFBczd1QkRBVmJ6aFRlTm1VcU5xWVpNQXFxUGxUa2J5LUNrc2dHVVNWQXBlNnkyUWVHaXctWVJkSTBYSnkxN3R6MW9uNWYtaElZeHVEaldxWFR3VE9LbFBMNlhOX0FBb1RNaWd0c2xabG9BdnFXUGNSazJSdTJ2aUp6cndOa1BKU2I2Q3lEaFVySnFOWDBuVjE2UWd0MlRiR2c?oc=5",
         "domain": "pbs",
@@ -35991,21 +36000,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeVZqM3c1OW4wY1ExZ1llNXU2WlcybUJjdUxsclVyeW9VVmVtdW1hZmVQYUpIRGlsN05HZ2ZaV01rOTI4TVRqMVdTTm5WUWUzeFlKQnduNTNXOVVmWWM3dGZPWm9KckxSRkI2WjV5YlRDakFNdkNaRmJZdlJkbFB3TEV2aENhcXozMk0wOFJJdElQTk5pUUdYUlFxQ1pjaE9Ec3B0a3Q3VTDSAa4BQVVfeXFMTlpSWXJOSHB2NzhhZkUxeUpqLVNIVHlkc3YyMzl2dkRhaXhiVGxlRkd1dXg0cVlqTFY0WXlreURPWUFYYmlCWXdybGZGR21RNTBFOVgtanhTVkRLOXB0OVlfS056THZSMGlnYVdjYkpkQXdCbGktVkxSLTFkS1JKaDFmMTdXN3dxZThNMV9keWxEcFU4T2NnaU9ZT3ZaZVpmc3FBR05mN0hMdnBLejNR?oc=5",
-        "domain": "cnbc",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T120001Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5",
         "domain": "reuters",
         "language": "",
         "tone": 0,
         "seendate": "20261214T071159Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeVZqM3c1OW4wY1ExZ1llNXU2WlcybUJjdUxsclVyeW9VVmVtdW1hZmVQYUpIRGlsN05HZ2ZaV01rOTI4TVRqMVdTTm5WUWUzeFlKQnduNTNXOVVmWWM3dGZPWm9KckxSRkI2WjV5YlRDakFNdkNaRmJZdlJkbFB3TEV2aENhcXozMk0wOFJJdElQTk5pUUdYUlFxQ1pjaE9Ec3B0a3Q3VTDSAa4BQVVfeXFMTlpSWXJOSHB2NzhhZkUxeUpqLVNIVHlkc3YyMzl2dkRhaXhiVGxlRkd1dXg0cVlqTFY0WXlreURPWUFYYmlCWXdybGZGR21RNTBFOVgtanhTVkRLOXB0OVlfS056THZSMGlnYVdjYkpkQXdCbGktVkxSLTFkS1JKaDFmMTdXN3dxZThNMV9keWxEcFU4T2NnaU9ZT3ZaZVpmc3FBR05mN0hMdnBLejNR?oc=5",
+        "domain": "cnbc",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T120001Z",
         "source": "GoogleNews"
       },
       {
@@ -36027,30 +36036,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "NemesIIS leads to multiple strains of ransomware",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3pVTl9lLXBEZ21DZjVxM3IyYldzdTBIek04RW1PSlJwaVl3U1NleWZsUVZsVmZYVHU1X1JsY3ZtRkNWc0kxR3Vwak5BVVdKTFR3ZG9ET202emZYZFp6aXhOVTFid1NLaHEyUFNXRW1La0pzRk5XVmRHLVRsS2MyX1JSQXdJR3B5REE?oc=5",
-        "domain": "sophos",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261213T214946Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "A cyberattack seized the City of Omaha. Experts say they’re increasingly common.",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmtKZDg1UHR5NksyQl82bDZ3eVEyTTBmY0VjUHhiZXhZWndvdktaVGZycllkWGxHZVBScGtNekdNMkVjMG42Qy1BZi1fd1RKTVRDdkxUT3F4c0JLSnpkb1c4NGVpUXloQUNPODBmaGJURFJNSy0zNGwxQXF0UmExeFFEc1pjSHRnVEJSVDIwNTBRRVozNms1VEhLOElyUkFQWmJlOVp6RERIWGtMOE40RWhNbU0tOXJCOUpCZHF0cW1KLTI4VmRkY0g0ZUU?oc=5",
         "domain": "nebraskapublicmedia",
         "language": "",
         "tone": 0,
         "seendate": "20261216T210449Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVGFDU1Izb3BMQ2pfR1VoODVSQnZUUGlnQzF6bFpVeG9sN2FiNzhnclA2RmpMSWNvdzRVQmdNdlJLemlRMGFvZC1PaGx3bVQ3X1pNeC05b0tFYXRqckRyNE43QkxzMGlObXBIWGdZdw?oc=5",
-        "domain": "recordedfuture",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T012829Z",
         "source": "GoogleNews"
       },
       {
@@ -36063,6 +36054,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVGFDU1Izb3BMQ2pfR1VoODVSQnZUUGlnQzF6bFpVeG9sN2FiNzhnclA2RmpMSWNvdzRVQmdNdlJLemlRMGFvZC1PaGx3bVQ3X1pNeC05b0tFYXRqckRyNE43QkxzMGlObXBIWGdZdw?oc=5",
+        "domain": "recordedfuture",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T012829Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTE2TFNMTld4M2VBZEhXTDBLYW1BMFBMU3BYTldyTmEtcVNNSWxjTWVHX0phRGc5Z3NjTHlydmNTSnlPckJ5ZFJYQmdpcUk5bTh3ckstNlgyR2pfQW9mR0doRDZGQzBlNjU1b1pfcWU3ZEVEY29fZWEwVVVFSmhscWFaakw3Z1ZqcVlOaXMxdjM2RV9K0gGaAUFVX3lxTE1HcE5ic1RqZVRkQ0NSXy05d3R3VXh6OGFFMS1PZEN4dEVqSlY4N3BiSm51WUxXOUpockN3RnVYSEpkdENNVkFJMWVsR0xWNWR6MXNsYzFsZFFaU2lsUHNjN0tVSWhKY09FS0gzMEZKbl9NQVhuTVRrUEVHdGlzOUhlWWk5WFYtb3ZqQzFfbTBIWnhOcDdQYVdnTXc?oc=5",
         "domain": "securityweek",
@@ -36072,12 +36072,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Akira ransomware group disrupted in sweeping global crackdown",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdG1tQjN1QzBULU5BbkQ2Q2VhVXBib2Q0TU5hWDlZQ0ZuN2JGN2FGdEVna3JBTTF6Q0JBWDljYi1sT25SQ2d3V3d6dXVjOWtXeld5N1pWM1AzLUt0cmhIalpPRFZNTG1nLU9HWEcyMmUtdHI1d0MzbVZ4QTRodkk?oc=5",
+        "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWZpUUlEYzR4N3IyLU1XMF8tbUQxQk1QR2JLbXJocUkycGZ2X2Nqcy13azFORjFzM2I3cjZMSUVrWW41SWxzbVVkQW50TFZYN3Z3MS1halJla1hmMDNYUlVOcWJRR1FyWGZmQlVsYklBVGVDYjctaWlvMW9GZmhFc01WNWxOQ1ZwelRaSGxvb0JQZ1JOTTFaYklSLWJYSHROZ21raWdfRVlsUXJldHc?oc=5",
         "domain": "cybersecuritydive",
         "language": "",
         "tone": 0,
-        "seendate": "20261215T000819Z",
+        "seendate": "20261217T170432Z",
         "source": "GoogleNews"
       },
       {
@@ -36108,21 +36108,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWZpUUlEYzR4N3IyLU1XMF8tbUQxQk1QR2JLbXJocUkycGZ2X2Nqcy13azFORjFzM2I3cjZMSUVrWW41SWxzbVVkQW50TFZYN3Z3MS1halJla1hmMDNYUlVOcWJRR1FyWGZmQlVsYklBVGVDYjctaWlvMW9GZmhFc01WNWxOQ1ZwelRaSGxvb0JQZ1JOTTFaYklSLWJYSHROZ21raWdfRVlsUXJldHc?oc=5",
+        "title": "Akira ransomware group disrupted in sweeping global crackdown",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdG1tQjN1QzBULU5BbkQ2Q2VhVXBib2Q0TU5hWDlZQ0ZuN2JGN2FGdEVna3JBTTF6Q0JBWDljYi1sT25SQ2d3V3d6dXVjOWtXeld5N1pWM1AzLUt0cmhIalpPRFZNTG1nLU9HWEcyMmUtdHI1d0MzbVZ4QTRodkk?oc=5",
         "domain": "cybersecuritydive",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T170432Z",
+        "seendate": "20261215T000819Z",
         "source": "GoogleNews"
       },
       {
-        "title": "ReEmployCT Cyberattack Recovery",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
-        "domain": "ct.gov-connecticutsofficialstatewebsite.gov",
+        "title": "Cyberattack hits Australia’s Home Affairs Department",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXRYZkhqR1FUMDN6ay1NS0NiOTZ1RlFQbXh6OGJnNDNZcGdGdWF4cjZLSnRaUEpHQV82ZmVySlBtellXWXpsem5Ydm84TDlrVjBXQlRzZmlhWTVwSm8zMlZpNS1Ob3JwNXNBOWRjZTI4QzEwQU9fZE9GdXJ2aV9tV2xKVUYzYlBWU2ZJNTJxTS1kam1xUkxSRtIBngFBVV95cUxQV1pJazNGcTZTZTZQSG1mYzV5WEpkOEE3VWJqTmNGREtpZFVBTjJNWnM5d0p0WUk4NmF1VDNPZnV3QnlZcDktd29CeUJvZWY0ZXZIbzVTN0ZUSzU1UjF2X3VuczQ5T3VhMmc0NHQ4UWZCQzdYdG1HUmFWN0xPQjNsejdENjhBWm51WG1QT1dTdDhUVS1tU0xsVUN1a2dZQQ?oc=5",
+        "domain": "aljazeera",
         "language": "",
         "tone": 0,
-        "seendate": "20261220T105459Z",
+        "seendate": "20261220T090825Z",
         "source": "GoogleNews"
       },
       {
@@ -36135,21 +36135,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUpEMTNkTGVyaDlTTnpJakxSVmZOLVMtODhLeWRnc2wzRlljOUx4OVlWSEV0cTFUdTEzbWxndF94cHFKYmxFd0g4MTYzWXZjMUd0TS1sbnZ2dDlfemJWR2pXR05IQXVVYm51X256UUs2MDdzdFc4aTdRNklDRjVMc1dzVmFwMUNLNlJzMlZlMXp1a1E1TTJ1SVZSdVI4RzdqQ284ekkxdkVXU3dFd19RM3JFZ3BnS0U2bWI3cGVNclZaQQ?oc=5",
-        "domain": "theregister",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T143100Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "NemesIIS (CVE-2026-142748): Pre-Authentication RCE in Microsoft IIS and ASP.NET Framework",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcHMzXzg3VVlMekVCTEw5VFR0Mlh5dXpoY3JFTGhlcjhsVzFURWdoS00zYjRwcTFjTVJRM0JwNEpkblV1UnN6WGZvRllKZTk5VElEUEhwbl9YMUQ4emp3WEtUVk8yVTZvTlFwRk8tTnoxQjYtUkxMc2FVUHpPNW5sWkoxTEExZnhtSC1iTHlBUGJFSmhGWlc2M3BWNEVOa3FXRWpiN1hDMEs0ZEQyeEE?oc=5",
         "domain": "bitsight",
         "language": "",
         "tone": 0,
         "seendate": "20261215T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hxMjNheDkzZjZBUllBdmg1M0FpRHREYm9iaW5tbnhiVmNadzgzbk1RTl9rYVJuQXF6RzJpa2R2ZXBSWTZra2c0UHdiWkNxVWlVWmZxYi12U202TjNHQ25TYVpnSWtrd1ZOOG0yb0ZQZlp3Vm95QXo5RW5wVEVNUTdublR0WGJRZkNB?oc=5",
+        "domain": "helpnetsecurity",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T121845Z",
         "source": "GoogleNews"
       },
       {
@@ -36162,12 +36162,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hxMjNheDkzZjZBUllBdmg1M0FpRHREYm9iaW5tbnhiVmNadzgzbk1RTl9rYVJuQXF6RzJpa2R2ZXBSWTZra2c0UHdiWkNxVWlVWmZxYi12U202TjNHQ25TYVpnSWtrd1ZOOG0yb0ZQZlp3Vm95QXo5RW5wVEVNUTdublR0WGJRZkNB?oc=5",
-        "domain": "helpnetsecurity",
+        "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUpEMTNkTGVyaDlTTnpJakxSVmZOLVMtODhLeWRnc2wzRlljOUx4OVlWSEV0cTFUdTEzbWxndF94cHFKYmxFd0g4MTYzWXZjMUd0TS1sbnZ2dDlfemJWR2pXR05IQXVVYm51X256UUs2MDdzdFc4aTdRNklDRjVMc1dzVmFwMUNLNlJzMlZlMXp1a1E1TTJ1SVZSdVI4RzdqQ284ekkxdkVXU3dFd19RM3JFZ3BnS0U2bWI3cGVNclZaQQ?oc=5",
+        "domain": "theregister",
         "language": "",
         "tone": 0,
-        "seendate": "20261214T121845Z",
+        "seendate": "20261214T143100Z",
         "source": "GoogleNews"
       },
       {
@@ -36207,12 +36207,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Cybersecurity leaders are not alright",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vdElIbGQySzBrbDlvT1JuVjhRWVhXc0NwbGNQcnVYMFlhNzBYVlRlUnliR0xpNHZTYUhxYU1objlKZ1BYLVpiRTNZRy03MjJDaV9PUTdVQUY5LVpSQ0Z0Z3BfMWFGLU5zM19WUnNrZHBMZ2VheVpqN2hOeVY?oc=5",
-        "domain": "techcrunch",
+        "title": "FBI investigating cyberattack on Omaha, Douglas County IT systems",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaERhNjA4VkU0aC1Ub0R4VEhSZUNsZkt2VUFtN3RtQzlVRkRmWUxobWdlYjYxOVRhLUQ1MWptMHY4SmRBU1dreVdSWVBCOWtlZy1uMEJDU1BSZDlsNTJzOXp1clU4ZHFfcGd2aGt3eVlUYXlmVTQ3QTVKb1NKYzh2SWNQT3lEYm9weTA2WkVDVmVPeENfZU5uSE5KVTczZ2htMDlUdnFHZmJmT3dZcjhaYlFtWDlfU2JfTGM0?oc=5",
+        "domain": "nebraskapublicmedia",
         "language": "",
         "tone": 0,
-        "seendate": "20261219T024500Z",
+        "seendate": "20261215T205724Z",
         "source": "GoogleNews"
       },
       {
@@ -36222,15 +36222,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261216T111831Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd200aWJ5S3dtbW9UU05jQm1Ob1dsX01uYTFWRk1fT2Z3U1djV3RKSXh5eXl1YW1GNU4yWWZVeURfclJaR25sSlR2NGQ0eWdKejlCLThFSWNIbDBfVF92d25NbHVMUTgxRk9DX3k4aWdHV3lya1haVFlNZllBMWI4cNIBhgFBVV95cUxQcjEtWXVNWlFNZTVneXltMnpIZi1kRGYwSy01VW9sNUtXSzlGcUJJQU1jel8zeXVuYW1EYkh4bktLTGJzX1NXNnFLWEJjaE0wOXNFdDIxSU5pZmRnczBUa2JFVlMzdThOZ0o0VEdIY2FPMzc1TTMxRFdkNFlzeEtXQ2QwMnEtZw?oc=5",
-        "domain": "securityweek",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T123020Z",
         "source": "GoogleNews"
       },
       {
@@ -36252,6 +36243,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXhXV2FCSTdBVW40NnR4NFIxSm1RV1BaeUt3cmU4RnlwMnJpeFM3cmtHNDNCNXZwOHF2QXpLVUhoY0FnQjNBS001WDRJcWl6Z1ExVEVYaWpWbFJUMjZWY25vVXFCRHZNTzQ1dFJudG9xamlsLXU1N002UFlzRTRaMThBcWxpMTB5bDYyd2VoY1R2dGZHV1YxbnZ1Mkp0dXA3cEcyTFE5cmhGUU9J0gGyAUFVX3lxTFBMZS0xR0l0Z19WekF2VWVCSWpNbVljbkxNNFlhLVVacUJwbzNGM3BRYnNWc3ZzODZQcU8zWGpHb0VtVHJjVkFSM2lIT05ac2w0WVBueDRmaUt5MkRNLWR6TnNHZFI3N1lFb3E0Rm84LVhadDNIbGtYcGQwLTVLdDVBV0J0eTJUaVFIaVV2VlN0REFhdnBKM2dlVDMyejFhdjFtb0c0R19uamplbWwwLXRNWWc?oc=5",
+        "domain": "aljazeera",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261219T203349Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd200aWJ5S3dtbW9UU05jQm1Ob1dsX01uYTFWRk1fT2Z3U1djV3RKSXh5eXl1YW1GNU4yWWZVeURfclJaR25sSlR2NGQ0eWdKejlCLThFSWNIbDBfVF92d25NbHVMUTgxRk9DX3k4aWdHV3lya1haVFlNZllBMWI4cNIBhgFBVV95cUxQcjEtWXVNWlFNZTVneXltMnpIZi1kRGYwSy01VW9sNUtXSzlGcUJJQU1jel8zeXVuYW1EYkh4bktLTGJzX1NXNnFLWEJjaE0wOXNFdDIxSU5pZmRnczBUa2JFVlMzdThOZ0o0VEdIY2FPMzc1TTMxRFdkNFlzeEtXQ2QwMnEtZw?oc=5",
+        "domain": "securityweek",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T123020Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Multinational operation disrupts Akira ransomware group, police say",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFMeDlsTjNGRUlBLXFNMFBPa201dS1QTmNIdEtqV252Sjk5eWRWcFBXX3B4QVNFSDVKbzBhUjM4cGRZWVVwZU14cEJBWWhQaVRpdGRyN2UxbmUxbk1IcVB3dmNLRjhaeHo2anhJS2NhdUl2Y295QkRtbmlIcDJ6d05aR2M2YmVZbkYtTXBtS0xDX0I4OW1QdEdTWnNJZ1dCWUZWTGppTzIzeVJyNXZWa05kQWZVeldCTlFwSGM5b3BmQW5VSXJNY3NaOA?oc=5",
         "domain": "reuters",
@@ -36261,12 +36270,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXhXV2FCSTdBVW40NnR4NFIxSm1RV1BaeUt3cmU4RnlwMnJpeFM3cmtHNDNCNXZwOHF2QXpLVUhoY0FnQjNBS001WDRJcWl6Z1ExVEVYaWpWbFJUMjZWY25vVXFCRHZNTzQ1dFJudG9xamlsLXU1N002UFlzRTRaMThBcWxpMTB5bDYyd2VoY1R2dGZHV1YxbnZ1Mkp0dXA3cEcyTFE5cmhGUU9J0gGyAUFVX3lxTFBMZS0xR0l0Z19WekF2VWVCSWpNbVljbkxNNFlhLVVacUJwbzNGM3BRYnNWc3ZzODZQcU8zWGpHb0VtVHJjVkFSM2lIT05ac2w0WVBueDRmaUt5MkRNLWR6TnNHZFI3N1lFb3E0Rm84LVhadDNIbGtYcGQwLTVLdDVBV0J0eTJUaVFIaVV2VlN0REFhdnBKM2dlVDMyejFhdjFtb0c0R19uamplbWwwLXRNWWc?oc=5",
-        "domain": "aljazeera",
+        "title": "Cybersecurity leaders are not alright",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vdElIbGQySzBrbDlvT1JuVjhRWVhXc0NwbGNQcnVYMFlhNzBYVlRlUnliR0xpNHZTYUhxYU1objlKZ1BYLVpiRTNZRy03MjJDaV9PUTdVQUY5LVpSQ0Z0Z3BfMWFGLU5zM19WUnNrZHBMZ2VheVpqN2hOeVY?oc=5",
+        "domain": "techcrunch",
         "language": "",
         "tone": 0,
-        "seendate": "20261219T203349Z",
+        "seendate": "20261219T024500Z",
         "source": "GoogleNews"
       },
       {
@@ -36279,12 +36288,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "CVE-2026-145930: Dirty Wrap Linux Kernel Vulnerability Enables Root Privilege Escalation and Container Escape",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0s4QXdpRWZQZXozbjdHSVJVUFVnR2JPdm56S0pvN055aFpkVjc5T3ZpQV9mQjBld29CM0pmZ01HRTl0UVRvTzJzOEZDMmNXQUJQcFo3ZXlTVUlLbzEtRi0wcnVncjVmUU9nSmJvbWkwMUZPSUtGY2kwazZwOUtCdno4NkltaUk?oc=5",
-        "domain": "socprime",
+        "title": "Spain's Redsys says November cyberattack may have affected 500,000 bank cards",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVPcnpZYl85RXEyYWdzRG1RdXFtUmVHakI3SlY2NWZUMzJpX0hJNklxVDVPSXUzS1RzYmZjUjdKMFZaSzVtZHRGUEFiUmhpYVJpUUxVQW50ZG01dUlsbDFqc1MtSnZQSXU4YkNXMFMzalJVbU9XMjFSTmxicWQ4NWdYMTBsbGlmZWRMaTBqVkRIM0VLMjJWNnRSWkUxZlZoRi1WN05EbEZJSmVjSEpV?oc=5",
+        "domain": "reuters",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T180841Z",
+        "seendate": "20261215T140140Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "CVE-2026-140097: Critical Vite Dev Server Flaw Exploited to Steal Developer Credentials",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHgySU9Qckk4QVBHdS1Xb2dBX2RpSzZicVlKb3hLQjNnUnNMYWtSVFY3X0laRVZTT2NhdlVNUW9ZVkNKV3pkWnYtbTNfQW1TbzFQeDVCRXZvdXZBcTBzeEV0ZXdEZ0VNb2hBLXFHLTJNRnhCR3EzODY3eDEteV9nQ2pUQjM1aVZtdDE3R0RjTmI3dDJOOVJ5QS1Oa0oxQnRrWnl6TG1WdkRyR3RLM1licG5TY0pXaUU?oc=5",
+        "domain": "oxsecurity",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T130927Z",
         "source": "GoogleNews"
       },
       {
@@ -36297,30 +36315,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Spain's Redsys says November cyberattack may have affected 500,000 bank cards",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVPcnpZYl85RXEyYWdzRG1RdXFtUmVHakI3SlY2NWZUMzJpX0hJNklxVDVPSXUzS1RzYmZjUjdKMFZaSzVtZHRGUEFiUmhpYVJpUUxVQW50ZG01dUlsbDFqc1MtSnZQSXU4YkNXMFMzalJVbU9XMjFSTmxicWQ4NWdYMTBsbGlmZWRMaTBqVkRIM0VLMjJWNnRSWkUxZlZoRi1WN05EbEZJSmVjSEpV?oc=5",
-        "domain": "reuters",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T140140Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Colorado’s state financial system taken offline amid wave of cybersecurity disruptions",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS21yZmIxWWRRbnJQbzc2Q3RtbkVISjNqcEtiU0NfcHBKdzRLUGt5MS1Bc0tLczZPMWJZTVFWSGw2OHJpWWhIRDlkeUlBbGwwcWl6NnhLWTdHQXFQRjM2dW45ZS04VlE0cHNVenRoRGtoV0NLclpSVmFyYWZEUUNjMw?oc=5",
         "domain": "coloradonewsline",
         "language": "",
         "tone": 0,
         "seendate": "20261214T110438Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CVE-2026-140097: Critical Vite Dev Server Flaw Exploited to Steal Developer Credentials",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHgySU9Qckk4QVBHdS1Xb2dBX2RpSzZicVlKb3hLQjNnUnNMYWtSVFY3X0laRVZTT2NhdlVNUW9ZVkNKV3pkWnYtbTNfQW1TbzFQeDVCRXZvdXZBcTBzeEV0ZXdEZ0VNb2hBLXFHLTJNRnhCR3EzODY3eDEteV9nQ2pUQjM1aVZtdDE3R0RjTmI3dDJOOVJ5QS1Oa0oxQnRrWnl6TG1WdkRyR3RLM1licG5TY0pXaUU?oc=5",
-        "domain": "oxsecurity",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T130927Z",
         "source": "GoogleNews"
       },
       {
@@ -36342,6 +36342,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDRvcV9tS2VyaV8zZFB0eDl6UTY3dDFrZ2JrNU9yM21WZUVRd3g2M3o4d3Vha0wzNFlOdmc1eVZvcVJLNVE3b0xjd2F1Wnp0QU5ha2ZiNHdITWtDblVMcGxXeW5weGYxTnM2NHljZGh6VmNyajdFNGxiOGRBZVNpbDBKbElWcjFIdTFZ?oc=5",
+        "domain": "theguardian",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261220T140000Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "French investment manager Ardian hit by 'major' cybersecurity incident​",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTHNPaXlrbWYyT0JRcnlydXJwNEFCWG1CSThHVGViZGdoSFhQWHJCYmNFZ0w1OHFnbmRCU3JkUzA5WTE2dExnenI1LUQ4cTVxMlBiZVNVNEl0Ulp0Y0dnT19ZUTJyQU9mZVN6NzI2ckF1UkRqSnVIdXJGQnlHTU1SeHJmazdtU3NYV09SS1BEci1aNFlGc0YwN015R080UWpvMlBfNlVwSWNRcXVEcHJmNnN1WmdKZw?oc=5",
         "domain": "reuters",
@@ -36351,21 +36360,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Cyberattack hits Australia’s Home Affairs Department",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXRYZkhqR1FUMDN6ay1NS0NiOTZ1RlFQbXh6OGJnNDNZcGdGdWF4cjZLSnRaUEpHQV82ZmVySlBtellXWXpsem5Ydm84TDlrVjBXQlRzZmlhWTVwSm8zMlZpNS1Ob3JwNXNBOWRjZTI4QzEwQU9fZE9GdXJ2aV9tV2xKVUYzYlBWU2ZJNTJxTS1kam1xUkxSRtIBngFBVV95cUxQV1pJazNGcTZTZTZQSG1mYzV5WEpkOEE3VWJqTmNGREtpZFVBTjJNWnM5d0p0WUk4NmF1VDNPZnV3QnlZcDktd29CeUJvZWY0ZXZIbzVTN0ZUSzU1UjF2X3VuczQ5T3VhMmc0NHQ4UWZCQzdYdG1HUmFWN0xPQjNsejdENjhBWm51WG1QT1dTdDhUVS1tU0xsVUN1a2dZQQ?oc=5",
-        "domain": "aljazeera",
+        "title": "Companies hit hard by ransomware groups exploiting Microsoft vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM0dVQ09rM3VQMkpjclcxOGhjT2dfdHg4enc3dXJVYWF6V2duY2FxZG9YNjNaTWJuZjE5Ukp3V2g5RnB0bktWRHNfZnRCMnpidUNxVWdCTnN6N0V2R0doQ21GU0lBalRORF9KWlUzbzBKeEg5X1d5ekRxUGd0WkJIbjRvdHJzZl9SMFB1aUlEWEI0Uk9wa2lfVUtPT0hnZEFLRmJ0LWZzaGUzSWNRX3NxT1VJWEFMbjFKckJnYzNlTDZNWWduOGN3WlVvYXdOb3Mwd1l4ZGZtUTc5SF84cHQ0OUE2bEZwYVBUU1gwT3ppam5mRFJMeXRF?oc=5",
+        "domain": "9news",
         "language": "",
         "tone": 0,
-        "seendate": "20261220T090825Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
-        "domain": "reuters",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T062600Z",
+        "seendate": "20261216T023800Z",
         "source": "GoogleNews"
       },
       {
@@ -36378,12 +36378,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Swiss cybersecurity incidents at key infrastructure hit record for second month running",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV0ducU5MRGVSMnVpMlk5d0FzX0tsLUxVNXpwaENtbXVHczNYdmcxVU9CTnoxSTR6NFBXdU9QT245d1MwdDAtZ0pSYUFRMkRaR0FReENaaHpTSzhESjZnQ3ZzSjEtNE9Vd01LSWVuVUw5SGppYm53T19JRVRSQmUzYjE0QVlnQVJ5X1E5YTRLbWpwVE1waHV4dlZ6dDVRRE5VVzJfZ0h4LXE4UkZQMy1GZDdWTWpDdWpoR2c4TjVzNzZHbHZRQXhmblFkak54Zw?oc=5",
+        "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
         "domain": "reuters",
         "language": "",
         "tone": 0,
-        "seendate": "20261216T113532Z",
+        "seendate": "20261216T062600Z",
         "source": "GoogleNews"
       }
     ]
@@ -36418,6 +36418,15 @@
       "source": "GoogleNews"
     },
     {
+      "title": "ReEmployCT Cyberattack Recovery",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
+      "domain": "ct.gov-connecticutsofficialstatewebsite.gov",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261219T080000Z",
+      "source": "GoogleNews"
+    },
+    {
       "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY05WaXA3YkJTQzNXOTZPempXb0JOUldqRVFBczd1QkRBVmJ6aFRlTm1VcU5xWVpNQXFxUGxUa2J5LUNrc2dHVVNWQXBlNnkyUWVHaXctWVJkSTBYSnkxN3R6MW9uNWYtaElZeHVEaldxWFR3VE9LbFBMNlhOX0FBb1RNaWd0c2xabG9BdnFXUGNSazJSdTJ2aUp6cndOa1BKU2I2Q3lEaFVySnFOWDBuVjE2UWd0MlRiR2c?oc=5",
       "domain": "pbs",
@@ -36445,21 +36454,21 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeVZqM3c1OW4wY1ExZ1llNXU2WlcybUJjdUxsclVyeW9VVmVtdW1hZmVQYUpIRGlsN05HZ2ZaV01rOTI4TVRqMVdTTm5WUWUzeFlKQnduNTNXOVVmWWM3dGZPWm9KckxSRkI2WjV5YlRDakFNdkNaRmJZdlJkbFB3TEV2aENhcXozMk0wOFJJdElQTk5pUUdYUlFxQ1pjaE9Ec3B0a3Q3VTDSAa4BQVVfeXFMTlpSWXJOSHB2NzhhZkUxeUpqLVNIVHlkc3YyMzl2dkRhaXhiVGxlRkd1dXg0cVlqTFY0WXlreURPWUFYYmlCWXdybGZGR21RNTBFOVgtanhTVkRLOXB0OVlfS056THZSMGlnYVdjYkpkQXdCbGktVkxSLTFkS1JKaDFmMTdXN3dxZThNMV9keWxEcFU4T2NnaU9ZT3ZaZVpmc3FBR05mN0hMdnBLejNR?oc=5",
-      "domain": "cnbc",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261217T120001Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5",
       "domain": "reuters",
       "language": "",
       "tone": 0,
       "seendate": "20261214T071159Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeVZqM3c1OW4wY1ExZ1llNXU2WlcybUJjdUxsclVyeW9VVmVtdW1hZmVQYUpIRGlsN05HZ2ZaV01rOTI4TVRqMVdTTm5WUWUzeFlKQnduNTNXOVVmWWM3dGZPWm9KckxSRkI2WjV5YlRDakFNdkNaRmJZdlJkbFB3TEV2aENhcXozMk0wOFJJdElQTk5pUUdYUlFxQ1pjaE9Ec3B0a3Q3VTDSAa4BQVVfeXFMTlpSWXJOSHB2NzhhZkUxeUpqLVNIVHlkc3YyMzl2dkRhaXhiVGxlRkd1dXg0cVlqTFY0WXlreURPWUFYYmlCWXdybGZGR21RNTBFOVgtanhTVkRLOXB0OVlfS056THZSMGlnYVdjYkpkQXdCbGktVkxSLTFkS1JKaDFmMTdXN3dxZThNMV9keWxEcFU4T2NnaU9ZT3ZaZVpmc3FBR05mN0hMdnBLejNR?oc=5",
+      "domain": "cnbc",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261217T120001Z",
       "source": "GoogleNews"
     },
     {
@@ -36481,15 +36490,6 @@
       "source": "GoogleNews"
     },
     {
-      "title": "NemesIIS leads to multiple strains of ransomware",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3pVTl9lLXBEZ21DZjVxM3IyYldzdTBIek04RW1PSlJwaVl3U1NleWZsUVZsVmZYVHU1X1JsY3ZtRkNWc0kxR3Vwak5BVVdKTFR3ZG9ET202emZYZFp6aXhOVTFid1NLaHEyUFNXRW1La0pzRk5XVmRHLVRsS2MyX1JSQXdJR3B5REE?oc=5",
-      "domain": "sophos",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261213T214946Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "A cyberattack seized the City of Omaha. Experts say they’re increasingly common.",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmtKZDg1UHR5NksyQl82bDZ3eVEyTTBmY0VjUHhiZXhZWndvdktaVGZycllkWGxHZVBScGtNekdNMkVjMG42Qy1BZi1fd1RKTVRDdkxUT3F4c0JLSnpkb1c4NGVpUXloQUNPODBmaGJURFJNSy0zNGwxQXF0UmExeFFEc1pjSHRnVEJSVDIwNTBRRVozNms1VEhLOElyUkFQWmJlOVp6RERIWGtMOE40RWhNbU0tOXJCOUpCZHF0cW1KLTI4VmRkY0g0ZUU?oc=5",
       "domain": "nebraskapublicmedia",
@@ -36499,21 +36499,21 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVGFDU1Izb3BMQ2pfR1VoODVSQnZUUGlnQzF6bFpVeG9sN2FiNzhnclA2RmpMSWNvdzRVQmdNdlJLemlRMGFvZC1PaGx3bVQ3X1pNeC05b0tFYXRqckRyNE43QkxzMGlObXBIWGdZdw?oc=5",
-      "domain": "recordedfuture",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261217T012829Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "The 7 biggest cybersecurity breaches of 2026",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IeWNsVjB2d0lLaURWUXYtckpKNzR4WXFyMjRfTDZqSkdQdlBQV2N1bU85M3haVUsta3NlWmwwZXRvU2NkQmh6aUFEcnVuR2l3SUN3bVdsWXhib05IWi02MWRuNENZdnAtZlB1TkxB?oc=5",
       "domain": "mashable",
       "language": "",
       "tone": 0,
       "seendate": "20261215T100353Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVGFDU1Izb3BMQ2pfR1VoODVSQnZUUGlnQzF6bFpVeG9sN2FiNzhnclA2RmpMSWNvdzRVQmdNdlJLemlRMGFvZC1PaGx3bVQ3X1pNeC05b0tFYXRqckRyNE43QkxzMGlObXBIWGdZdw?oc=5",
+      "domain": "recordedfuture",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261217T012829Z",
       "source": "GoogleNews"
     },
     {
@@ -36529,10 +36529,10 @@
   "timeseries": [],
   "llm_summary": "",
   "early_warning": {
-    "issued_at": "2026-12-20T12:54:44.952022+00:00",
+    "issued_at": "2026-12-20T21:57:40.711087+00:00",
     "horizon": "next 30 days",
     "classification": "global-exploitation-pressure-not-organisation-breach-probability",
-    "score": 75.7,
+    "score": 75.2,
     "level": "SEVERE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -36755,7 +36755,7 @@
         "available": true,
         "score": 41.2,
         "frontier_count": 40,
-        "global_above_threshold": 17950,
+        "global_above_threshold": 17949,
         "threshold": 0.1,
         "accelerated_7d_count": 1,
         "maximum_7d_delta": 0.08251,
@@ -36768,7 +36768,7 @@
             "percentile": 0.99951,
             "delta_7d": 0.08251,
             "relative_delta_7d": 0.09,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2016-2183"
           },
           {
@@ -36777,7 +36777,7 @@
             "percentile": 0.9995,
             "delta_7d": 0.03714,
             "relative_delta_7d": 0.039,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2020-14181"
           },
           {
@@ -36786,7 +36786,7 @@
             "percentile": 0.99984,
             "delta_7d": 0.02475,
             "relative_delta_7d": 0.025,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2023-50387"
           },
           {
@@ -36795,7 +36795,7 @@
             "percentile": 0.99962,
             "delta_7d": 0.02302,
             "relative_delta_7d": 0.024,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2020-13379"
           },
           {
@@ -36804,7 +36804,7 @@
             "percentile": 0.99945,
             "delta_7d": 0.022,
             "relative_delta_7d": 0.023,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2024-6387"
           },
           {
@@ -36813,7 +36813,7 @@
             "percentile": 0.99945,
             "delta_7d": 0.01207,
             "relative_delta_7d": 0.012,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2022-1471"
           },
           {
@@ -36822,7 +36822,7 @@
             "percentile": 0.99944,
             "delta_7d": 0.00643,
             "relative_delta_7d": 0.007,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2017-1000028"
           },
           {
@@ -36831,7 +36831,7 @@
             "percentile": 0.99942,
             "delta_7d": 0.00463,
             "relative_delta_7d": 0.005,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2026-43284"
           },
           {
@@ -36840,7 +36840,7 @@
             "percentile": 0.99975,
             "delta_7d": 0.00314,
             "relative_delta_7d": 0.003,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2014-0195"
           },
           {
@@ -36849,7 +36849,7 @@
             "percentile": 0.9999,
             "delta_7d": 0.00281,
             "relative_delta_7d": 0.003,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2021-45105"
           },
           {
@@ -36858,16 +36858,16 @@
             "percentile": 0.99947,
             "delta_7d": 0.0024,
             "relative_delta_7d": 0.002,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2020-16040"
           },
           {
             "cve": "CVE-2023-37679",
             "epss": 0.99434,
-            "percentile": 0.99942,
+            "percentile": 0.99943,
             "delta_7d": 0.0023,
             "relative_delta_7d": 0.002,
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "url": "https://api.first.org/data/v1/epss?cve=CVE-2023-37679"
           }
         ],
@@ -36877,12 +36877,12 @@
         "id": "exploit_narrative_pressure",
         "label": "Cross-source exploit precursor language",
         "available": true,
-        "score": 65.0,
+        "score": 63.0,
         "events_considered": 50,
         "matched_event_count": 11,
         "matched_share": 0.22,
-        "independent_sources": 28,
-        "unique_cves": 6,
+        "independent_sources": 30,
+        "unique_cves": 5,
         "cross_source_baskets": 2,
         "baskets": [
           {
@@ -36902,7 +36902,7 @@
           },
           {
             "id": "campaign_shift",
-            "independent_sources": 7,
+            "independent_sources": 8,
             "cross_source_confirmed": true
           }
         ],
@@ -36934,36 +36934,10 @@
             "cves": []
           },
           {
-            "title": "NemesIIS leads to multiple strains of ransomware",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3pVTl9lLXBEZ21DZjVxM3IyYldzdTBIek04RW1PSlJwaVl3U1NleWZsUVZsVmZYVHU1X1JsY3ZtRkNWc0kxR3Vwak5BVVdKTFR3ZG9ET202emZYZFp6aXhOVTFid1NLaHEyUFNXRW1La0pzRk5XVmRHLVRsS2MyX1JSQXdJR3B5REE?oc=5",
-            "source": "sophos",
-            "observed_at": "20261213T214946Z",
-            "baskets": [
-              "campaign_shift"
-            ],
-            "terms": [
-              "ransomware"
-            ],
-            "cves": []
-          },
-          {
             "title": "Akira ransomware group disrupted in sweeping global crackdown",
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdG1tQjN1QzBULU5BbkQ2Q2VhVXBib2Q0TU5hWDlZQ0ZuN2JGN2FGdEVna3JBTTF6Q0JBWDljYi1sT25SQ2d3V3d6dXVjOWtXeld5N1pWM1AzLUt0cmhIalpPRFZNTG1nLU9HWEcyMmUtdHI1d0MzbVZ4QTRodkk?oc=5",
             "source": "cybersecuritydive",
             "observed_at": "20261215T000819Z",
-            "baskets": [
-              "campaign_shift"
-            ],
-            "terms": [
-              "ransomware"
-            ],
-            "cves": []
-          },
-          {
-            "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUpEMTNkTGVyaDlTTnpJakxSVmZOLVMtODhLeWRnc2wzRlljOUx4OVlWSEV0cTFUdTEzbWxndF94cHFKYmxFd0g4MTYzWXZjMUd0TS1sbnZ2dDlfemJWR2pXR05IQXVVYm51X256UUs2MDdzdFc4aTdRNklDRjVMc1dzVmFwMUNLNlJzMlZlMXp1a1E1TTJ1SVZSdVI4RzdqQ284ekkxdkVXU3dFd19RM3JFZ3BnS0U2bWI3cGVNclZaQQ?oc=5",
-            "source": "theregister",
-            "observed_at": "20261214T143100Z",
             "baskets": [
               "campaign_shift"
             ],
@@ -36992,6 +36966,19 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hxMjNheDkzZjZBUllBdmg1M0FpRHREYm9iaW5tbnhiVmNadzgzbk1RTl9rYVJuQXF6RzJpa2R2ZXBSWTZra2c0UHdiWkNxVWlVWmZxYi12U202TjNHQ25TYVpnSWtrd1ZOOG0yb0ZQZlp3Vm95QXo5RW5wVEVNUTdublR0WGJRZkNB?oc=5",
             "source": "helpnetsecurity",
             "observed_at": "20261214T121845Z",
+            "baskets": [
+              "campaign_shift"
+            ],
+            "terms": [
+              "ransomware"
+            ],
+            "cves": []
+          },
+          {
+            "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUpEMTNkTGVyaDlTTnpJakxSVmZOLVMtODhLeWRnc2wzRlljOUx4OVlWSEV0cTFUdTEzbWxndF94cHFKYmxFd0g4MTYzWXZjMUd0TS1sbnZ2dDlfemJWR2pXR05IQXVVYm51X256UUs2MDdzdFc4aTdRNklDRjVMc1dzVmFwMUNLNlJzMlZlMXp1a1E1TTJ1SVZSdVI4RzdqQ284ekkxdkVXU3dFd19RM3JFZ3BnS0U2bWI3cGVNclZaQQ?oc=5",
+            "source": "theregister",
+            "observed_at": "20261214T143100Z",
             "baskets": [
               "campaign_shift"
             ],
@@ -37055,6 +37042,19 @@
               "ransomware"
             ],
             "cves": []
+          },
+          {
+            "title": "Companies hit hard by ransomware groups exploiting Microsoft vulnerability",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM0dVQ09rM3VQMkpjclcxOGhjT2dfdHg4enc3dXJVYWF6V2duY2FxZG9YNjNaTWJuZjE5Ukp3V2g5RnB0bktWRHNfZnRCMnpidUNxVWdCTnN6N0V2R0doQ21GU0lBalRORF9KWlUzbzBKeEg5X1d5ekRxUGd0WkJIbjRvdHJzZl9SMFB1aUlEWEI0Uk9wa2lfVUtPT0hnZEFLRmJ0LWZzaGUzSWNRX3NxT1VJWEFMbjFKckJnYzNlTDZNWWduOGN3WlVvYXdOb3Mwd1l4ZGZtUTc5SF84cHQ0OUE2bEZwYVBUU1gwT3ppam5mRFJMeXRF?oc=5",
+            "source": "9news",
+            "observed_at": "20261216T023800Z",
+            "baskets": [
+              "campaign_shift"
+            ],
+            "terms": [
+              "ransomware"
+            ],
+            "cves": []
           }
         ]
       }
@@ -37079,7 +37079,7 @@
       {
         "id": "exploit_narrative_pressure",
         "title": "Cross-source exploit precursor language",
-        "score": 65.0,
+        "score": 63.0,
         "level": "ELEVATED",
         "why": "Weaponization or exploitation language is confirmed across distinct named sources."
       },
@@ -37092,16 +37092,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-08T23:35:07.582794+00:00",
-        "score": 54.8,
-        "level": "WATCH",
-        "components": {
-          "kev_addition_pressure": 60.1,
-          "epss_frontier_momentum": 25.0,
-          "exploit_narrative_pressure": 68.0
-        }
-      },
       {
         "timestamp": "2026-10-09T06:49:20.764015+00:00",
         "score": 48.2,
@@ -38891,6 +38881,16 @@
           "epss_frontier_momentum": 41.2,
           "exploit_narrative_pressure": 65.0
         }
+      },
+      {
+        "timestamp": "2026-12-20T21:57:40.711087+00:00",
+        "score": 75.2,
+        "level": "SEVERE",
+        "components": {
+          "kev_addition_pressure": 100.0,
+          "epss_frontier_momentum": 41.2,
+          "exploit_narrative_pressure": 63.0
+        }
       }
     ],
     "data_health": {
@@ -38898,7 +38898,7 @@
       "epss_frontier_count": 40,
       "epss_timeseries_count": 40,
       "news_events_considered": 50,
-      "independent_news_sources": 28,
+      "independent_news_sources": 30,
       "available_components": 3,
       "retained_components": []
     },
