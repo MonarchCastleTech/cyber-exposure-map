@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "cyber-exposure-map",
-    "generated": "2026-12-22T14:39:51.900181+00:00",
+    "generated": "2026-12-22T23:35:42.926522+00:00",
     "mode": "live",
     "sources": [
       "cisa_catalog",
@@ -35,16 +35,48 @@
   ],
   "live_data": {
     "cisa_catalog": {
-      "catalog_version": "2026.12.18",
-      "date_released": "2026-12-18T19:46:51.5617Z",
+      "catalog_version": "2026.12.22",
+      "date_released": "2026-12-22T17:44:22.387Z",
       "vulnerabilities": [
+        {
+          "cveID": "CVE-2026-138442",
+          "vendorProject": "ServiceNow",
+          "product": "ServiceNow AI Platform",
+          "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+          "dateAdded": "2026-12-22",
+          "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+          "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "dueDate": "2026-12-25",
+          "knownRansomwareCampaignUse": "Unknown",
+          "notes": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+          "cwes": [
+            "CWE-470"
+          ],
+          "source": "CISA-KEV"
+        },
+        {
+          "cveID": "CVE-2026-145459",
+          "vendorProject": "Apple",
+          "product": "iOS and iPadOS",
+          "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+          "dateAdded": "2026-12-22",
+          "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+          "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "dueDate": "2026-12-25",
+          "knownRansomwareCampaignUse": "Unknown",
+          "notes": "https://support.apple.com/en-us/150281 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+          "cwes": [
+            "CWE-89"
+          ],
+          "source": "CISA-KEV"
+        },
         {
           "cveID": "CVE-2026-152070",
           "vendorProject": "Acronis",
           "product": "Acronis Backup",
           "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
           "dateAdded": "2026-12-18",
-          "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+          "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
           "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
           "dueDate": "2027-01-01",
           "knownRansomwareCampaignUse": "Unknown",
@@ -318,7 +350,7 @@
           "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
           "dateAdded": "2026-12-16",
           "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-          "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+          "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
           "dueDate": "2026-12-19",
           "knownRansomwareCampaignUse": "Unknown",
           "notes": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
@@ -1370,7 +1402,7 @@
           "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
           "dueDate": "2026-11-24",
           "knownRansomwareCampaignUse": "Unknown",
-          "notes": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-124194 ; https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
+          "notes": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-124194 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
           "cwes": [
             "CWE-356"
           ],
@@ -1994,7 +2026,7 @@
           "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
           "dueDate": "2026-10-16",
           "knownRansomwareCampaignUse": "Unknown",
-          "notes": "https:/forums.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935 ; https://nvd.nist.gov/vuln/detail/CVE-2026-104935",
+          "notes": "https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-104935",
           "cwes": [
             "CWE-290"
           ],
@@ -2010,7 +2042,7 @@
           "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
           "dueDate": "2026-10-16",
           "knownRansomwareCampaignUse": "Unknown",
-          "notes": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-96951 ; BOD 26-04: BOD 26-04: Prioritizing Security Updates Based on Risk | CISA ; Forensics Triage Requirements: BOD 26-04: Implementation Guidance for Prioritizing Security Updates Based on Risk | CISA ;  https://nvd.nist.gov/vuln/detail/CVE-2026-96951",
+          "notes": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-96951 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ;  https://nvd.nist.gov/vuln/detail/CVE-2026-96951",
           "cwes": [
             "CWE-77"
           ],
@@ -2764,7 +2796,7 @@
           "product": "Starlette",
           "vulnerabilityName": "Kludex Starlette HTTP Request/Response Smuggling Vulnerability",
           "dateAdded": "2026-09-02",
-          "shortDescription": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chaned with CVE-2026-42271.",
+          "shortDescription": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chained with CVE-2026-42271.",
           "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
           "dueDate": "2026-09-16",
           "knownRansomwareCampaignUse": "Unknown",
@@ -4614,7 +4646,7 @@
         {
           "cveID": "CVE-2026-20122",
           "vendorProject": "Cisco",
-          "product": "Catalyst SD-WAN Manger",
+          "product": "Catalyst SD-WAN Manager",
           "vulnerabilityName": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
           "dateAdded": "2026-04-20",
           "shortDescription": "Cisco Catalyst SD-WAN Manager contains an incorrect use of privileged APIs vulnerability due to improper file handling on the API interface of an affected system. An attacker could exploit this vulnerability by uploading a malicious file on the local file system. A successful exploit could allow the attacker to overwrite arbitrary files on the affected system and gain vmanage user privileges.",
@@ -6660,7 +6692,7 @@
           "cveID": "CVE-2025-54236",
           "vendorProject": "Adobe",
           "product": "Commerce and Magento",
-          "vulnerabilityName": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
+          "vulnerabilityName": "Adobe Commerce and Magento Improper Input Validation Vulnerability",
           "dateAdded": "2025-10-24",
           "shortDescription": "Adobe Commerce and Magento Open Source contain an improper input validation vulnerability that could allow an attacker to take over customer accounts through the Commerce REST API.",
           "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
@@ -7443,10 +7475,10 @@
         {
           "cveID": "CVE-2025-8876",
           "vendorProject": "N-able",
-          "product": "N-Central",
-          "vulnerabilityName": "N-able N-Central Command Injection Vulnerability",
+          "product": "N-central",
+          "vulnerabilityName": "N-able N-central Command Injection Vulnerability",
           "dateAdded": "2025-08-13",
-          "shortDescription": "N-able N-Central contains a command injection vulnerability via improper sanitization of user input.",
+          "shortDescription": "N-able N-central contains a command injection vulnerability via improper sanitization of user input.",
           "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
           "dueDate": "2025-08-20",
           "knownRansomwareCampaignUse": "Unknown",
@@ -7457,10 +7489,10 @@
         {
           "cveID": "CVE-2025-8875",
           "vendorProject": "N-able",
-          "product": "N-Central",
-          "vulnerabilityName": "N-able N-Central Insecure Deserialization Vulnerability",
+          "product": "N-central",
+          "vulnerabilityName": "N-able N-central Insecure Deserialization Vulnerability",
           "dateAdded": "2025-08-13",
-          "shortDescription": "N-able N-Central contains an insecure deserialization vulnerability that could lead to command execution.",
+          "shortDescription": "N-able N-central contains an insecure deserialization vulnerability that could lead to command execution.",
           "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
           "dueDate": "2025-08-20",
           "knownRansomwareCampaignUse": "Unknown",
@@ -11005,7 +11037,7 @@
           "cveID": "CVE-2014-0502",
           "vendorProject": "Adobe",
           "product": "Flash Player",
-          "vulnerabilityName": "Adobe Flash Player Double Free Vulnerablity",
+          "vulnerabilityName": "Adobe Flash Player Double Free Vulnerability",
           "dateAdded": "2024-09-17",
           "shortDescription": "Adobe Flash Player contains a double free vulnerability that allows a remote attacker to execute arbitrary code.",
           "requiredAction": "The impacted product is end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue utilization of the product.",
@@ -11051,7 +11083,7 @@
           "cveID": "CVE-2014-0497",
           "vendorProject": "Adobe",
           "product": "Flash Player",
-          "vulnerabilityName": "Adobe Flash Player Integer Underflow Vulnerablity",
+          "vulnerabilityName": "Adobe Flash Player Integer Underflow Vulnerability",
           "dateAdded": "2024-09-17",
           "shortDescription": "Adobe Flash Player contains an integer underflow vulnerability that allows a remote attacker to execute arbitrary code.",
           "requiredAction": "The impacted product is end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue utilization of the product.",
@@ -12440,7 +12472,7 @@
           "cveID": "CVE-2021-36380",
           "vendorProject": "Sunhillo",
           "product": "SureLine",
-          "vulnerabilityName": "Sunhillo SureLine OS Command Injection Vulnerablity",
+          "vulnerabilityName": "Sunhillo SureLine OS Command Injection Vulnerability",
           "dateAdded": "2024-03-05",
           "shortDescription": "Sunhillo SureLine contains an OS command injection vulnerability that allows an attacker to cause a denial-of-service or utilize the device for persistence on the network via shell metacharacters in ipAddr or dnsAddr in /cgi/networkDiag.cgi.",
           "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
@@ -16548,7 +16580,7 @@
           "product": "Kernel",
           "vulnerabilityName": "Linux Kernel Privilege Escalation Vulnerability",
           "dateAdded": "2022-09-15",
-          "shortDescription": "Linux kernel fails to check all 64 bits of attr.config passed by user space, resulting to out-of-bounds access of the perf_swevent_enabled array in sw_perf_event_destroy(). Explotation allows for privilege escalation.",
+          "shortDescription": "Linux kernel fails to check all 64 bits of attr.config passed by user space, resulting to out-of-bounds access of the perf_swevent_enabled array in sw_perf_event_destroy(). Exploitation allows for privilege escalation.",
           "requiredAction": "Apply updates per vendor instructions.",
           "dueDate": "2022-10-06",
           "knownRansomwareCampaignUse": "Unknown",
@@ -17794,7 +17826,7 @@
           "product": "PowerPoint",
           "vulnerabilityName": "Microsoft PowerPoint Buffer Overflow Vulnerability",
           "dateAdded": "2022-06-08",
-          "shortDescription": "Microsoft PowerPoint contains a buffer overflow vulnerability that alllows for remote code execution.",
+          "shortDescription": "Microsoft PowerPoint contains a buffer overflow vulnerability that allows for remote code execution.",
           "requiredAction": "Apply updates per vendor instructions.",
           "dueDate": "2022-06-22",
           "knownRansomwareCampaignUse": "Unknown",
@@ -18284,7 +18316,7 @@
           "product": "Internet Explorer",
           "vulnerabilityName": "Microsoft Internet Explorer Privilege Escalation Vulnerability",
           "dateAdded": "2022-05-25",
-          "shortDescription": "Microsoft Internet Explorer cotains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.",
+          "shortDescription": "Microsoft Internet Explorer contains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.",
           "requiredAction": "Apply updates per vendor instructions.",
           "dueDate": "2022-06-15",
           "knownRansomwareCampaignUse": "Unknown",
@@ -20328,7 +20360,7 @@
           "product": "Internet Explorer",
           "vulnerabilityName": "Microsoft Internet Explorer Memory Corruption Vulnerability",
           "dateAdded": "2022-03-28",
-          "shortDescription": "The Microsoft JScript nd VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.",
+          "shortDescription": "The Microsoft JScript and VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.",
           "requiredAction": "Apply updates per vendor instructions.",
           "dueDate": "2022-04-18",
           "knownRansomwareCampaignUse": "Known",
@@ -22494,7 +22526,7 @@
         {
           "cveID": "CVE-2017-6744",
           "vendorProject": "Cisco",
-          "product": "IOS software",
+          "product": "IOS Software",
           "vulnerabilityName": "Cisco IOS Software SNMP Remote Code Execution Vulnerability",
           "dateAdded": "2022-03-03",
           "shortDescription": "The Simple Network Management Protocol (SNMP) subsystem of Cisco IOS 1 contains a vulnerability that could allow an authenticated, remote attacker to remotely execute code on an affected system or cause an affected system to reload. An attacker could exploit these vulnerabilities by sending a crafted SNMP packet to an affected system via IPv4 or IPv6.",
@@ -22764,7 +22796,7 @@
         {
           "cveID": "CVE-2017-12231",
           "vendorProject": "Cisco",
-          "product": "IOS software",
+          "product": "IOS Software",
           "vulnerabilityName": "Cisco IOS Software Network Address Translation Denial-of-Service Vulnerability",
           "dateAdded": "2022-03-03",
           "shortDescription": "A vulnerability in the implementation of Network Address Translation (NAT) functionality in Cisco IOS could allow an unauthenticated, remote attacker to cause a denial of service.",
@@ -24062,10 +24094,10 @@
         {
           "cveID": "CVE-2021-20038",
           "vendorProject": "SonicWall",
-          "product": "SMA 100 Appliances",
-          "vulnerabilityName": "SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability",
+          "product": "SMA100 Appliances",
+          "vulnerabilityName": "SonicWall SMA100 Appliances Stack-Based Buffer Overflow Vulnerability",
           "dateAdded": "2022-01-28",
-          "shortDescription": "SonicWall SMA 100 devies are vulnerable to an unauthenticated stack-based buffer overflow vulnerability where exploitation can result in code execution.",
+          "shortDescription": "SonicWall SMA100 devies are vulnerable to an unauthenticated stack-based buffer overflow vulnerability where exploitation can result in code execution.",
           "requiredAction": "Apply updates per vendor instructions.",
           "dueDate": "2022-02-11",
           "knownRansomwareCampaignUse": "Known",
@@ -24972,7 +25004,7 @@
           "product": "Apache",
           "vulnerabilityName": "Apache HTTP Server-Side Request Forgery (SSRF)",
           "dateAdded": "2021-12-01",
-          "shortDescription": "A crafted request uri-path can cause mod_proxy to forward the request to an origin server choosen by the remote user. This issue affects Apache HTTP Server 2.4.48 and earlier.",
+          "shortDescription": "A crafted request uri-path can cause mod_proxy to forward the request to an origin server chosen by the remote user. This issue affects Apache HTTP Server 2.4.48 and earlier.",
           "requiredAction": "Apply updates per vendor instructions.",
           "dueDate": "2021-12-15",
           "knownRansomwareCampaignUse": "Known",
@@ -26314,10 +26346,10 @@
         {
           "cveID": "CVE-2018-7600",
           "vendorProject": "Drupal",
-          "product": "Drupal Core",
-          "vulnerabilityName": "Drupal Core Remote Code Execution Vulnerability",
+          "product": "Drupal core",
+          "vulnerabilityName": "Drupal core Remote Code Execution Vulnerability",
           "dateAdded": "2021-11-03",
-          "shortDescription": "Drupal Core contains a remote code execution vulnerability that could allow an attacker to exploit multiple attack vectors on a Drupal site, resulting in complete site compromise.",
+          "shortDescription": "Drupal core contains a remote code execution vulnerability that could allow an attacker to exploit multiple attack vectors on a Drupal site, resulting in complete site compromise.",
           "requiredAction": "Apply updates per vendor instructions.",
           "dueDate": "2022-05-03",
           "knownRansomwareCampaignUse": "Known",
@@ -26607,7 +26639,7 @@
           "cveID": "CVE-2020-16013",
           "vendorProject": "Google",
           "product": "Chromium V8",
-          "vulnerabilityName": "Google Chromium V8 Incorrect Implementation Vulnerabililty",
+          "vulnerabilityName": "Google Chromium V8 Incorrect Implementation Vulnerability",
           "dateAdded": "2021-11-03",
           "shortDescription": "Google Chromium V8 Engine contains an inappropriate implementation vulnerability that allows a remote attacker to potentially exploit heap corruption via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
           "requiredAction": "Apply updates per vendor instructions.",
@@ -35964,30 +35996,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Cyberattack targets Libya’s government websites, disrupts services",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0VWQkM0azlmaENRWncwRFcyc0E1WktqM05fY2V2MW5uNFVRcm5vNkpRcnVod1I5ZzB4dzJUUkZEN0p3d1pQcWtMTTJEa0VpRWZYcmNWWHJ1RUJOQk5GUy1ZMFU0UnE4cTlhOXBlUHdXeUVxSEE2bXYzbi04STBjUVUzR3RKR2NJb21Hd2hsRjFVY1ZaeHNqNEY1TWd1ZU9PTm1IQU1kREVLUdIBrwFBVV95cUxOcU9nQjdQRVVoSmNoUUs5a0ZQTkNWVFFvd3NOQkZ4aVFuaUdOZ3hfdmV2YjNacHRobkhWWjhBSnlJUkV2SHVtWnZMT2N0Y0lFREFKN1ljRmdQNG5JV2xNdTZ3ck9nTWZCWHh2QjBfR0hhWVEwRzR0MFhVVTlJMmRVd0d5ME1rTmZ6Y3p1WUNOVlRuS0VQblIxQVQta3NZZE5MWi03RGtOUTVZVGp6V0ZF?oc=5",
-        "domain": "aljazeera",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T004120Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
-        "domain": "cybersecuritydive",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T173926Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "ReEmployCT Cyberattack Recovery",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
         "domain": "ct.gov-connecticutsofficialstatewebsite.gov",
         "language": "",
         "tone": 0,
         "seendate": "20261216T012707Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cyberattack targets Libya’s government websites, disrupts services",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0VWQkM0azlmaENRWncwRFcyc0E1WktqM05fY2V2MW5uNFVRcm5vNkpRcnVod1I5ZzB4dzJUUkZEN0p3d1pQcWtMTTJEa0VpRWZYcmNWWHJ1RUJOQk5GUy1ZMFU0UnE4cTlhOXBlUHdXeUVxSEE2bXYzbi04STBjUVUzR3RKR2NJb21Hd2hsRjFVY1ZaeHNqNEY1TWd1ZU9PTm1IQU1kREVLUdIBrwFBVV95cUxOcU9nQjdQRVVoSmNoUUs5a0ZQTkNWVFFvd3NOQkZ4aVFuaUdOZ3hfdmV2YjNacHRobkhWWjhBSnlJUkV2SHVtWnZMT2N0Y0lFREFKN1ljRmdQNG5JV2xNdTZ3ck9nTWZCWHh2QjBfR0hhWVEwRzR0MFhVVTlJMmRVd0d5ME1rTmZ6Y3p1WUNOVlRuS0VQblIxQVQta3NZZE5MWi03RGtOUTVZVGp6V0ZF?oc=5",
+        "domain": "aljazeera",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T004120Z",
         "source": "GoogleNews"
       },
       {
@@ -36009,6 +36032,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWZpUUlEYzR4N3IyLU1XMF8tbUQxQk1QR2JLbXJocUkycGZ2X2Nqcy13azFORjFzM2I3cjZMSUVrWW41SWxzbVVkQW50TFZYN3Z3MS1halJla1hmMDNYUlVOcWJRR1FyWGZmQlVsYklBVGVDYjctaWlvMW9GZmhFc01WNWxOQ1ZwelRaSGxvb0JQZ1JOTTFaYklSLWJYSHROZ21raWdfRVlsUXJldHc?oc=5",
+        "domain": "cybersecuritydive",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T170432Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "A cyberattack seized the City of Omaha. Experts say they’re increasingly common.",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmtKZDg1UHR5NksyQl82bDZ3eVEyTTBmY0VjUHhiZXhZWndvdktaVGZycllkWGxHZVBScGtNekdNMkVjMG42Qy1BZi1fd1RKTVRDdkxUT3F4c0JLSnpkb1c4NGVpUXloQUNPODBmaGJURFJNSy0zNGwxQXF0UmExeFFEc1pjSHRnVEJSVDIwNTBRRVozNms1VEhLOElyUkFQWmJlOVp6RERIWGtMOE40RWhNbU0tOXJCOUpCZHF0cW1KLTI4VmRkY0g0ZUU?oc=5",
         "domain": "nebraskapublicmedia",
@@ -36024,15 +36056,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261216T204700Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Brunello Cucinelli Hit by Possible Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbm1lVUlZc2JVeWp4OS0wSjBnUVdBdVd5VTlMRnBUaC1IOGVhMkhZRWsyQ2w4dEVwT1lBVVdGbFlNejN3RHRCcDJFcjhoTENybGdCcXFBVFA0VnNGRGNxelE4VElCX1ZKdE4xWDRtd2tuYkd1azZzUkpHTEtBZlBBR05pdEtwcUJtbVhHNEl2TUdTcGx3UHc?oc=5",
-        "domain": "wsj",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T134400Z",
         "source": "GoogleNews"
       },
       {
@@ -36054,84 +36077,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Nestlé hit with lawsuit as cyberattack fallout escalates",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMmtnSWp0RmN1aVkySWkxLVdHMXltbmF5dEp6WTB2ZXpHOUxTNmxYRTcta2FfVmZvbjduMkpobTRucS1mSXF3TTJsbTBYLVh6eVhtb29Yd2dTNkpILTJZMjgyc0tUQ2xtT2lKdHFDZG45dzZKRXFpNE04RldGUmZ3WXllU0JqZ0VpVG5zWG5PTVRSOTRCSTdSV3JHcE5oeE5iVWtna3lCN2N6NmFEREw5dVFRZw?oc=5",
-        "domain": "foodnavigator.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T095055Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0gtMF9tTkRxQ2VSbl9yWXQ0aHE5NVE1UTZaTzdKRFIwUDhMT0lYb00wODlBTVFYVXgtVzZtMnE1Zjc4U3VkZno2OWpBUUE3YndlR1ZOWVk4WmlQUFhwbFZrY1A5RnNkakFNUTh4X2lZRlpBbTNKbkpEeEVzY0R2UXNyTFl6TUwzTFh2ZW9waFhJbDJYNzhULWlocDBZNTZENjVN?oc=5",
         "domain": "rapid7",
         "language": "",
         "tone": 0,
         "seendate": "20261216T173358Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRElHX2tScHZma2JRQ0NsM1E3MWFfOVFTd0VIdVJXVkVZT21DTWtPTk5MWVQxN1ZiNGdRbUJsbGxJbU9sMGhlVkVJcU9XbE5UQ3RJMW81NG5iSXIxU2haRWd0ZENBWXVYaXZmMUpqVnFpNW56ZEwxZGtsT3RISzIyYTRLeXNwaTRidWMzVC10YXhZRDB0V3NTQTVFb0ZXTnQ5NTdOcjY4RdIBrAFBVV95cUxNUGVidUl4RHhWV05XUkFUNXl0NjlCUXVXVDFpSDZScDNjeHV0d0drbjhadzdmSGFHVHVPY040c3NjS1BuTnVFckJNMkhVdzJqVERFR0RvVG5ldm9ZcGNXX21CQnp1T1lGNVAtUlRsWDloN3pxcC1aYTAwY2cwMnNSejNfTmtVbXpIYVN5eEJBLXZDaG11VW9tQXhHVzNScWFMcTNtam1QbGNYd2Q2?oc=5",
-        "domain": "aljazeera",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T203106Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGVyVjdlaTFWdGhtX3JVZjRpOVBWYS1SdnNUMDlMOUYwYmp0YWU5SVJEUHk4SUQ1dTZ5Nk9GMzVoSlFPTHhhMnBxVF9wZ0J1NEtXNWwzYWdINU5iRmFoaTFFVDFIN2FHaUNvb1Nha0RtUE5yTWtCUDBQR3JGeENtckVnUjk0d3liZWk2VTRmRnJ0Mk1vYzBVeTJEYlE0b2NhY3p2cQ?oc=5",
-        "domain": "cybersecuritydive",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T175429Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "A new kind of cyberattack is targeting coding agents",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGVOekpaaVBWY3lSSElJa0JPS1RMRFVmR3VlSEE3dDdVNVB6cmlSeWxYWFliS1N0cERUd241R2hmRW9TaUo2SkFEenVZSXRlRld3Um03SjEyNDhZZk5GekdGTlMwQ3FNd1FFWm4tSGZnbVpFaDNEYm5naGFhUFUwQjc0QTB1SzZoc1FwRnVVWjk?oc=5",
-        "domain": "techcrunch",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T204947Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeVZqM3c1OW4wY1ExZ1llNXU2WlcybUJjdUxsclVyeW9VVmVtdW1hZmVQYUpIRGlsN05HZ2ZaV01rOTI4TVRqMVdTTm5WUWUzeFlKQnduNTNXOVVmWWM3dGZPWm9KckxSRkI2WjV5YlRDakFNdkNaRmJZdlJkbFB3TEV2aENhcXozMk0wOFJJdElQTk5pUUdYUlFxQ1pjaE9Ec3B0a3Q3VTDSAa4BQVVfeXFMTlpSWXJOSHB2NzhhZkUxeUpqLVNIVHlkc3YyMzl2dkRhaXhiVGxlRkd1dXg0cVlqTFY0WXlreURPWUFYYmlCWXdybGZGR21RNTBFOVgtanhTVkRLOXB0OVlfS056THZSMGlnYVdjYkpkQXdCbGktVkxSLTFkS1JKaDFmMTdXN3dxZThNMV9keWxEcFU4T2NnaU9ZT3ZaZVpmc3FBR05mN0hMdnBLejNR?oc=5",
-        "domain": "cnbc",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T120001Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpa2JzUmJaYkVTei1TTlA3dy1QSUdxanRucllWTDlZc3FramVHT0xMR1ZtZTVSY1ZQNVNMYjkyVWRDeGNkamt2TlpqSDVhVk5QeE9xcGQ2MjNUYTByaGo1V25hMVg3WGdMcFZoblRMX1ZjX0XSAXhBVV95cUxPWHBscDRsTk0yN2YtWmU2VHNBd0ZWRUNTd2JIaXB2TFZMeE9sWWlpdzRlS25rZ1p5VzdrZnRtYW1vU3h6cGhLckhEakcySUp6R2liLXlSMWpPSmR4aHUtbFpYNXZaenI4RGk3eXNweENUQ3JXMkV4Ykg?oc=5",
-        "domain": "cnbc",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T190724Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWZpUUlEYzR4N3IyLU1XMF8tbUQxQk1QR2JLbXJocUkycGZ2X2Nqcy13azFORjFzM2I3cjZMSUVrWW41SWxzbVVkQW50TFZYN3Z3MS1halJla1hmMDNYUlVOcWJRR1FyWGZmQlVsYklBVGVDYjctaWlvMW9GZmhFc01WNWxOQ1ZwelRaSGxvb0JQZ1JOTTFaYklSLWJYSHROZ21raWdfRVlsUXJldHc?oc=5",
-        "domain": "cybersecuritydive",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T170432Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVGFDU1Izb3BMQ2pfR1VoODVSQnZUUGlnQzF6bFpVeG9sN2FiNzhnclA2RmpMSWNvdzRVQmdNdlJLemlRMGFvZC1PaGx3bVQ3X1pNeC05b0tFYXRqckRyNE43QkxzMGlObXBIWGdZdw?oc=5",
-        "domain": "recordedfuture",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T012829Z",
         "source": "GoogleNews"
       },
       {
@@ -36144,15 +36095,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNieEg1aV9jTi1FdWstMS1xWjV2emg0V1dmclhmNEZvaWdSUWpSWHYwaTFYNmxXbDYyMWZvYVN4YkpEenV1TmFNaEdhRjJSTHJCNkNmQ21lQlNLQ3Q3TEdhcWFJaVp6TkZMUV9hQTVUa1dDNE8yeXljcFQyanhhQUxyUmtCd3dKTmlLeGlaRUdtd2RjOTIwTkRnS1paUVJwdEs3bm5ENnQ5Y280UTJRVTJQTQ?oc=5",
-        "domain": "reuters",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T171524Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Spain's traffic authority says services hit by cyberattack",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ19rTXNjVDZJcVVhbHRzS0lZazE1bjZQazh4cDJtZlpzTlBTTGRqSkZ2NzR2M3R6TkNpYWpEVXJDb2hCVXVCZ2pocVNOMTFGUmxKX1pKTENKbU5taWhfOFNQRVFHWlRUTXRHYjk1Q0lwUlFoNmgtUy02OGJhTGc5UGxnNFg1TzR2OEItZjQzVXRYWTJlbEtJRnhsQzdLSFdjeDFJXzNpckRPSS1GSWpnNnVxbnJZYnFQ?oc=5",
         "domain": "reuters",
@@ -36162,12 +36104,93 @@
         "source": "GoogleNews"
       },
       {
-        "title": "FBI investigating cyberattack on Omaha, Douglas County IT systems",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaERhNjA4VkU0aC1Ub0R4VEhSZUNsZkt2VUFtN3RtQzlVRkRmWUxobWdlYjYxOVRhLUQ1MWptMHY4SmRBU1dreVdSWVBCOWtlZy1uMEJDU1BSZDlsNTJzOXp1clU4ZHFfcGd2aGt3eVlUYXlmVTQ3QTVKb1NKYzh2SWNQT3lEYm9weTA2WkVDVmVPeENfZU5uSE5KVTczZ2htMDlUdnFHZmJmT3dZcjhaYlFtWDlfU2JfTGM0?oc=5",
-        "domain": "nebraskapublicmedia",
+        "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVGFDU1Izb3BMQ2pfR1VoODVSQnZUUGlnQzF6bFpVeG9sN2FiNzhnclA2RmpMSWNvdzRVQmdNdlJLemlRMGFvZC1PaGx3bVQ3X1pNeC05b0tFYXRqckRyNE43QkxzMGlObXBIWGdZdw?oc=5",
+        "domain": "recordedfuture",
         "language": "",
         "tone": 0,
-        "seendate": "20261215T205724Z",
+        "seendate": "20261217T012829Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRElHX2tScHZma2JRQ0NsM1E3MWFfOVFTd0VIdVJXVkVZT21DTWtPTk5MWVQxN1ZiNGdRbUJsbGxJbU9sMGhlVkVJcU9XbE5UQ3RJMW81NG5iSXIxU2haRWd0ZENBWXVYaXZmMUpqVnFpNW56ZEwxZGtsT3RISzIyYTRLeXNwaTRidWMzVC10YXhZRDB0V3NTQTVFb0ZXTnQ5NTdOcjY4RdIBrAFBVV95cUxNUGVidUl4RHhWV05XUkFUNXl0NjlCUXVXVDFpSDZScDNjeHV0d0drbjhadzdmSGFHVHVPY040c3NjS1BuTnVFckJNMkhVdzJqVERFR0RvVG5ldm9ZcGNXX21CQnp1T1lGNVAtUlRsWDloN3pxcC1aYTAwY2cwMnNSejNfTmtVbXpIYVN5eEJBLXZDaG11VW9tQXhHVzNScWFMcTNtam1QbGNYd2Q2?oc=5",
+        "domain": "aljazeera",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T203106Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeVZqM3c1OW4wY1ExZ1llNXU2WlcybUJjdUxsclVyeW9VVmVtdW1hZmVQYUpIRGlsN05HZ2ZaV01rOTI4TVRqMVdTTm5WUWUzeFlKQnduNTNXOVVmWWM3dGZPWm9KckxSRkI2WjV5YlRDakFNdkNaRmJZdlJkbFB3TEV2aENhcXozMk0wOFJJdElQTk5pUUdYUlFxQ1pjaE9Ec3B0a3Q3VTDSAa4BQVVfeXFMTlpSWXJOSHB2NzhhZkUxeUpqLVNIVHlkc3YyMzl2dkRhaXhiVGxlRkd1dXg0cVlqTFY0WXlreURPWUFYYmlCWXdybGZGR21RNTBFOVgtanhTVkRLOXB0OVlfS056THZSMGlnYVdjYkpkQXdCbGktVkxSLTFkS1JKaDFmMTdXN3dxZThNMV9keWxEcFU4T2NnaU9ZT3ZaZVpmc3FBR05mN0hMdnBLejNR?oc=5",
+        "domain": "cnbc",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T120001Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cyberattack disrupts Libyan state websites",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVJLX2hHUThzeWw5M19IRHpQWkNXTXpvYzg2ZEtXRTVkU1poME52WGFDVzNLUWhGMEdKNkxLOWQ4OXhtcHB5QWJSQ2tQbzA1UThxY0pmRUpIUVlnTkVQM3NNSkt2TFZoSnU3WnBXNXoxQWxfT0Jab2tWZ3drSldNbE1aSUgwc3NtbEloaWhvUk5TUUpqLXc?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261220T121847Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpa2JzUmJaYkVTei1TTlA3dy1QSUdxanRucllWTDlZc3FramVHT0xMR1ZtZTVSY1ZQNVNMYjkyVWRDeGNkamt2TlpqSDVhVk5QeE9xcGQ2MjNUYTByaGo1V25hMVg3WGdMcFZoblRMX1ZjX0XSAXhBVV95cUxPWHBscDRsTk0yN2YtWmU2VHNBd0ZWRUNTd2JIaXB2TFZMeE9sWWlpdzRlS25rZ1p5VzdrZnRtYW1vU3h6cGhLckhEakcySUp6R2liLXlSMWpPSmR4aHUtbFpYNXZaenI4RGk3eXNweENUQ3JXMkV4Ykg?oc=5",
+        "domain": "cnbc",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T190724Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGVyVjdlaTFWdGhtX3JVZjRpOVBWYS1SdnNUMDlMOUYwYmp0YWU5SVJEUHk4SUQ1dTZ5Nk9GMzVoSlFPTHhhMnBxVF9wZ0J1NEtXNWwzYWdINU5iRmFoaTFFVDFIN2FHaUNvb1Nha0RtUE5yTWtCUDBQR3JGeENtckVnUjk0d3liZWk2VTRmRnJ0Mk1vYzBVeTJEYlE0b2NhY3p2cQ?oc=5",
+        "domain": "cybersecuritydive",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T175429Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Portugal's Caixa Geral de Depositos targeted by cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVS1peG9JWUdWZXZVNnNLVXVlQVhBNjRNQW1aaHd4WVBJTmd3NnZfblNSNkVuWVlRMVZybzRIdWxhSHUyR2dlb1VBMXJsRUQ2MTkxVlVLWnpnUWphM1pkSTRwRDBNTmV4SVBycGRWV0NBcnVBZW5lM0ZZUzV5alIwNnB3RjlBd0cwLTdGcGtFN0VHSTI0QkpHdXktbS1ScXhTakE?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T133519Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNieEg1aV9jTi1FdWstMS1xWjV2emg0V1dmclhmNEZvaWdSUWpSWHYwaTFYNmxXbDYyMWZvYVN4YkpEenV1TmFNaEdhRjJSTHJCNkNmQ21lQlNLQ3Q3TEdhcWFJaVp6TkZMUV9hQTVUa1dDNE8yeXljcFQyanhhQUxyUmtCd3dKTmlLeGlaRUdtd2RjOTIwTkRnS1paUVJwdEs3bm5ENnQ5Y280UTJRVTJQTQ?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T171524Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nestlé cyberattack: What happened, when and why it matters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQS0tb0tueEdnMlJMdlByWmJRV0ozWDRuV0h6UVRZSFE1MG9yYVVCUlY0LXotdnZrS0dGcUhFQXl0MGp4WWlnWkJQaWMzUEpGUW5RWjhZVjZpXzROZVd2UU1QRERMYlJqQkhNUDBVaTdVRDVaMWdUaUJfajVaYVc2a2NBQzdjV2VGX2RZb2FacTA0ajdPV1hhOHhDVy12WDViTW5aUWJQLTVXQQ?oc=5",
+        "domain": "foodnavigator.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T104029Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekpDbXZfNE1raUJzamZIcnZ0MWNEUW9NRXRrTHB4TDRFNDBDUzA4OV9YR1NnM1V0d2RKUmNzYlpnNmhfOFEyc1pkQ2VkR25BQVJKWURzdGxjNXc5eUxudEhTNndNc3lyWk42UjV6ZWxseXdLbzhYYTJYSUJMWnhzOG9SWVgtcWxmWlFIV0JxMDdYSlh2TFHSAZsBQVVfeXFMTWZlRU1XSldLYjlWTVFiem9DbUNwRWxaSWlXTEh4Slp5bFkwUmdseExnQ1NvWUFmMXpodFpzV0xBZ1hxUUt4OGhYRGtsRXRIb3Q0VDZnczBnMzdNdTBnZlQ5VG9VWGVHMmtZcFlMNWtxSXZ3cXAxTHpIdWVLMWRSM2NlUF85VTZkNDZabFpJaVJTX256Uzl6a01iZDA?oc=5",
+        "domain": "securityweek",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T111831Z",
         "source": "GoogleNews"
       },
       {
@@ -36189,84 +36212,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Portugal's Caixa Geral de Depositos targeted by cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVS1peG9JWUdWZXZVNnNLVXVlQVhBNjRNQW1aaHd4WVBJTmd3NnZfblNSNkVuWVlRMVZybzRIdWxhSHUyR2dlb1VBMXJsRUQ2MTkxVlVLWnpnUWphM1pkSTRwRDBNTmV4SVBycGRWV0NBcnVBZW5lM0ZZUzV5alIwNnB3RjlBd0cwLTdGcGtFN0VHSTI0QkpHdXktbS1ScXhTakE?oc=5",
-        "domain": "reuters",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T133519Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "CVE-2026-131524 & CVE-2026-142383: Cisco and Fortinet",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNVNMVlNkaE44bFBIR1RDS3A4UmdXek9PR0hDTUpuWDFOWEpZQ1ZJOVh4cnhmTklrOUh6cUxpUlVaRTlTeXNfbU44ZEppd3FncGJxZjlfcm11SjNXMDZLUkpvY2Y1NUVHVTNLZjlzcDRtM3RCeUYwUDBVVQ?oc=5",
         "domain": "socprime",
         "language": "",
         "tone": 0,
         "seendate": "20261217T180840Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekpDbXZfNE1raUJzamZIcnZ0MWNEUW9NRXRrTHB4TDRFNDBDUzA4OV9YR1NnM1V0d2RKUmNzYlpnNmhfOFEyc1pkQ2VkR25BQVJKWURzdGxjNXc5eUxudEhTNndNc3lyWk42UjV6ZWxseXdLbzhYYTJYSUJMWnhzOG9SWVgtcWxmWlFIV0JxMDdYSlh2TFHSAZsBQVVfeXFMTWZlRU1XSldLYjlWTVFiem9DbUNwRWxaSWlXTEh4Slp5bFkwUmdseExnQ1NvWUFmMXpodFpzV0xBZ1hxUUt4OGhYRGtsRXRIb3Q0VDZnczBnMzdNdTBnZlQ5VG9VWGVHMmtZcFlMNWtxSXZ3cXAxTHpIdWVLMWRSM2NlUF85VTZkNDZabFpJaVJTX256Uzl6a01iZDA?oc=5",
-        "domain": "securityweek",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T111831Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTZqd0UxR1BsY1JIbnpzTnZTVS1EZ3VZeHRQOFB0b3lQMzZrVVJwOGZUUjR2TzVRd2pyTkR2ZmdIRGtjOEY2V0xMUWJXcHhMY3I5cnQ4dzU5ME5HYXlVdXVXemRDM29HNXBYMG1Vdm10WVQ4bFFxV21WN0g1SzJmUUpKdzNsTV9Jd29fdFJ3Vm1HMFpPZjNCQzZoSUZkdXh6dmI1M0kwQTdNMHU5UzFsd0hKWm51a3NsM0ZTT0pRUUFVVnhfb2c?oc=5",
-        "domain": "googlecloud",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261218T220405Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nestlé cyberattack: What happened, when and why it matters",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQS0tb0tueEdnMlJMdlByWmJRV0ozWDRuV0h6UVRZSFE1MG9yYVVCUlY0LXotdnZrS0dGcUhFQXl0MGp4WWlnWkJQaWMzUEpGUW5RWjhZVjZpXzROZVd2UU1QRERMYlJqQkhNUDBVaTdVRDVaMWdUaUJfajVaYVc2a2NBQzdjV2VGX2RZb2FacTA0ajdPV1hhOHhDVy12WDViTW5aUWJQLTVXQQ?oc=5",
-        "domain": "foodnavigator.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T104029Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Swiss cybersecurity incidents at key infrastructure hit record for second month running",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV0ducU5MRGVSMnVpMlk5d0FzX0tsLUxVNXpwaENtbXVHczNYdmcxVU9CTnoxSTR6NFBXdU9QT245d1MwdDAtZ0pSYUFRMkRaR0FReENaaHpTSzhESjZnQ3ZzSjEtNE9Vd01LSWVuVUw5SGppYm53T19JRVRSQmUzYjE0QVlnQVJ5X1E5YTRLbWpwVE1waHV4dlZ6dDVRRE5VVzJfZ0h4LXE4UkZQMy1GZDdWTWpDdWpoR2c4TjVzNzZHbHZRQXhmblFkak54Zw?oc=5",
-        "domain": "reuters",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T113532Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CVE-2026-143945: Critical JSON.parse() Flaw in Node.js 26 Opens Servers to Remote Code Execution",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SVDdOaGlZQ0M5MzVTeE9XZnA4UV9zcFRWN2VoSDVjU2RDQ2hfOXZPWVU0TE44R1dYYzlfX2hqakVoVnY5Yms4cVNMQzZmYVpYVzJSdWlyYUtNdHF1ZmZ2eldDZ050RU10OTFwSFA3bGxpajUwSXRv?oc=5",
-        "domain": "oxsecurity",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261218T114125Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd200aWJ5S3dtbW9UU05jQm1Ob1dsX01uYTFWRk1fT2Z3U1djV3RKSXh5eXl1YW1GNU4yWWZVeURfclJaR25sSlR2NGQ0eWdKejlCLThFSWNIbDBfVF92d25NbHVMUTgxRk9DX3k4aWdHV3lya1haVFlNZllBMWI4cNIBhgFBVV95cUxQcjEtWXVNWlFNZTVneXltMnpIZi1kRGYwSy01VW9sNUtXSzlGcUJJQU1jel8zeXVuYW1EYkh4bktLTGJzX1NXNnFLWEJjaE0wOXNFdDIxSU5pZmRnczBUa2JFVlMzdThOZ0o0VEdIY2FPMzc1TTMxRFdkNFlzeEtXQ2QwMnEtZw?oc=5",
-        "domain": "securityweek",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T123020Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTVNSWVjWXJUVHpPdG5fZFU2UDM1blJ6SVdKVkdzdFpYd2NYMjNZMmM0enVtWDlQUEc3bHB2MlRhbVJaOS1ERDJhVXgxdk9NMzQtSUJjZW5DTDVwQTNVNlpjakc4ZGl4Z05kRXlxYTRxNDdpYkRkSUF6QnJOMHgxRGpXRjNVOXlDdVdpVFZRaWvSAZYBQVVfeXFMTll0YUYzOF8tcTZIa1YwMVhjbHhGRUw3SXcyRU8tR011V1RjRVpacmUwQXpJTmwtZVR5WHc5WmxqeGZFTV83TjNXSEZCZmRwS3Y1VVJZLTJ6dGxkcE5KUC1XRkh4SUk1VEZ5WWttLUV2U0UwVXJON19XSmZtWmdQUVdqbm5MV3dFbkNBcUp1N2dUUzVHSHF3?oc=5",
-        "domain": "securityweek",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261218T114157Z",
         "source": "GoogleNews"
       },
       {
@@ -36279,12 +36230,48 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTJiLXA1eHNOOW9BdjRvYS15SWE0OVVGbUlWSkdGeW5ERHBEZ3p5TUZXVG5UYjVwajJlZmRPbUNoWWpLd2pST2RPWjVOaGFJQ1pJTVEyeGVocExiUWR3aWJqMWZhVHBLaEYyT29DMUJIQjdJVF80Y3J3TDZBcEt0VUdZUGdTbmJqOFZraHNLdTJoajBfMUM2VHB0LXhwRG9HU0lFTVJ3am9ibVcwdHdQWnJZYw?oc=5",
-        "domain": "csoonline",
+        "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTZqd0UxR1BsY1JIbnpzTnZTVS1EZ3VZeHRQOFB0b3lQMzZrVVJwOGZUUjR2TzVRd2pyTkR2ZmdIRGtjOEY2V0xMUWJXcHhMY3I5cnQ4dzU5ME5HYXlVdXVXemRDM29HNXBYMG1Vdm10WVQ4bFFxV21WN0g1SzJmUUpKdzNsTV9Jd29fdFJ3Vm1HMFpPZjNCQzZoSUZkdXh6dmI1M0kwQTdNMHU5UzFsd0hKWm51a3NsM0ZTT0pRUUFVVnhfb2c?oc=5",
+        "domain": "googlecloud",
         "language": "",
         "tone": 0,
-        "seendate": "20261215T190953Z",
+        "seendate": "20261218T220405Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T220556Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "CVE-2026-143945: Critical JSON.parse() Flaw in Node.js 26 Opens Servers to Remote Code Execution",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SVDdOaGlZQ0M5MzVTeE9XZnA4UV9zcFRWN2VoSDVjU2RDQ2hfOXZPWVU0TE44R1dYYzlfX2hqakVoVnY5Yms4cVNMQzZmYVpYVzJSdWlyYUtNdHF1ZmZ2eldDZ050RU10OTFwSFA3bGxpajUwSXRv?oc=5",
+        "domain": "oxsecurity",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T114125Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFg4bGhvclZFcmRUd0tQQWtsMUp0dXpkX2lINmNtc1E2WkdyS3VRMF9xMjJhYUZoX3Q4WWhlOWdhclVuZXJsUm9Fc2pXbVNUc3pCeUJ6dHl4NjRYQm8wR0MzMk9VZjY0MC1WOTZuVVBmVGl6WE5TYXowdnl5OS1lRG55SzYxc3pSOXlTa2t5cGY3TlZRU2sw0gGcAUFVX3lxTE1LdHBoMWhIeVY3SUZpNnR4V3liNVhtbHcwZEs2cGNfZXR0YmtEX1ZueEFNVk5udEtFa3Z6Mnh2cjdrYnNhbHNSelpBUmhBVkNyWjBpR0luTTNFbHIzTjctVDZ1YVhHQjRzaGZZWllrV1hkcFRhLXlXOXFjVlhnSHA3Y3IySU5iQXpFd3JvWXNCNUEtSWRhbjBzeUVJcw?oc=5",
+        "domain": "securityweek",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T094441Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd200aWJ5S3dtbW9UU05jQm1Ob1dsX01uYTFWRk1fT2Z3U1djV3RKSXh5eXl1YW1GNU4yWWZVeURfclJaR25sSlR2NGQ0eWdKejlCLThFSWNIbDBfVF92d25NbHVMUTgxRk9DX3k4aWdHV3lya1haVFlNZllBMWI4cNIBhgFBVV95cUxQcjEtWXVNWlFNZTVneXltMnpIZi1kRGYwSy01VW9sNUtXSzlGcUJJQU1jel8zeXVuYW1EYkh4bktLTGJzX1NXNnFLWEJjaE0wOXNFdDIxSU5pZmRnczBUa2JFVlMzdThOZ0o0VEdIY2FPMzc1TTMxRFdkNFlzeEtXQ2QwMnEtZw?oc=5",
+        "domain": "securityweek",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T123020Z",
         "source": "GoogleNews"
       },
       {
@@ -36294,6 +36281,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261217T234126Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTVNSWVjWXJUVHpPdG5fZFU2UDM1blJ6SVdKVkdzdFpYd2NYMjNZMmM0enVtWDlQUEc3bHB2MlRhbVJaOS1ERDJhVXgxdk9NMzQtSUJjZW5DTDVwQTNVNlpjakc4ZGl4Z05kRXlxYTRxNDdpYkRkSUF6QnJOMHgxRGpXRjNVOXlDdVdpVFZRaWvSAZYBQVVfeXFMTll0YUYzOF8tcTZIa1YwMVhjbHhGRUw3SXcyRU8tR011V1RjRVpacmUwQXpJTmwtZVR5WHc5WmxqeGZFTV83TjNXSEZCZmRwS3Y1VVJZLTJ6dGxkcE5KUC1XRkh4SUk1VEZ5WWttLUV2U0UwVXJON19XSmZtWmdQUVdqbm5MV3dFbkNBcUp1N2dUUzVHSHF3?oc=5",
+        "domain": "securityweek",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T114157Z",
         "source": "GoogleNews"
       },
       {
@@ -36315,12 +36311,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDRvcV9tS2VyaV8zZFB0eDl6UTY3dDFrZ2JrNU9yM21WZUVRd3g2M3o4d3Vha0wzNFlOdmc1eVZvcVJLNVE3b0xjd2F1Wnp0QU5ha2ZiNHdITWtDblVMcGxXeW5weGYxTnM2NHljZGh6VmNyajdFNGxiOGRBZVNpbDBKbElWcjFIdTFZ?oc=5",
-        "domain": "theguardian",
+        "title": "Swiss cybersecurity incidents at key infrastructure hit record for second month running",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV0ducU5MRGVSMnVpMlk5d0FzX0tsLUxVNXpwaENtbXVHczNYdmcxVU9CTnoxSTR6NFBXdU9QT245d1MwdDAtZ0pSYUFRMkRaR0FReENaaHpTSzhESjZnQ3ZzSjEtNE9Vd01LSWVuVUw5SGppYm53T19JRVRSQmUzYjE0QVlnQVJ5X1E5YTRLbWpwVE1waHV4dlZ6dDVRRE5VVzJfZ0h4LXE4UkZQMy1GZDdWTWpDdWpoR2c4TjVzNzZHbHZRQXhmblFkak54Zw?oc=5",
+        "domain": "reuters",
         "language": "",
         "tone": 0,
-        "seendate": "20261220T140000Z",
+        "seendate": "20261216T113532Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Carnegie Mellon University hit by AI-assisted cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3dIRDhDdmJNUXlvSk9yLWp5WVR0TEE0d3dfaC1aaWtKZmtWR0Vqa3lsUV9YOHhyX1IyZzFwRXo2a1J0ZEhQMmVzVmpybjh3Q3dOeEtnNkh4YXRpeVJCZmI3eWctQk9FXzdSd0tNbVRYeXBxZVlETndSbkRXMW1MU21sWXlJa0k?oc=5",
+        "domain": "cbsnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T000547Z",
         "source": "GoogleNews"
       },
       {
@@ -36333,12 +36338,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
-        "domain": "reuters",
+        "title": "Bank Loses $235 Million in Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1neDlvZW51TzYzdDl3ejhKUGluTjJGSElPQVVsLS1ZaWpXeXZaWWlWLXk5STBmTklWaV9FSEhOa2tiakREU0NZZHk0Y3ZxRzRuZG9TNnRBWm5MdEd2YlBwSVBkN0M1ekY3SDhLM2hudkIyeUttTWhidGNn?oc=5",
+        "domain": "futurism",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T220556Z",
+        "seendate": "20261222T155920Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDRvcV9tS2VyaV8zZFB0eDl6UTY3dDFrZ2JrNU9yM21WZUVRd3g2M3o4d3Vha0wzNFlOdmc1eVZvcVJLNVE3b0xjd2F1Wnp0QU5ha2ZiNHdITWtDblVMcGxXeW5weGYxTnM2NHljZGh6VmNyajdFNGxiOGRBZVNpbDBKbElWcjFIdTFZ?oc=5",
+        "domain": "theguardian",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261220T140000Z",
         "source": "GoogleNews"
       },
       {
@@ -36351,39 +36365,57 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Brunello Cucinelli, Loro Piana probe reported cyberattack on Italian luxury firms",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1A5UlVZcjFBSnlYQm1RZ2JZUkxjUTQyZ0xfRk1pS21oOV9GRmFZWllwbGtqZUo2ak1iMGk0VkoxeGpLbWZhaVk0ZkVBVkxHa2VRM0pUSXZ3cjVFSGprWG5uVm5XQWZFbW9pd1Y0MWtKZFVPTEtQZTZVVUlFRzMtZ0FmeTFMeGU4a0ducEthZDRaQnhrZWo4LTZnUlJ0T1FGN3hxcQ?oc=5",
-        "domain": "reuters",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T182617Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Omaha-Douglas County cyberattack: UNO cybersecurity research systems draws similar hacker attempts",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT0hRWUprYlBZUnN1aXJ4LUhGTHhVMlJUVlJVNU5CN3Y0MUw2VWlSM1Mzbi1hMXJ3NUd1cndqTzhCaVV1dEpYTmdyN0hfdl8xeVJPUXgyTVJlcENjc0lWLUNGUTlYbmRzYVV2UGE1UG44WmtkYU9CZllhV244SE9NNkh5ZWhZaWJJZ0JFMVA1MVlxYnZ5LUE?oc=5",
-        "domain": "wowt",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261218T213600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Allstate Says It Suffered AI-Driven Cyberattack in November",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96NUpYVGQ2N2lxNjV1SHJ6c3lPTUFZZmo2SmtMdlRwd3U3b0psRVRRVkpwWkZiTzhmb2VmWnpBR2FCZm1SMnFfd0FOSDhsMUxiRnA4aWt5Y3pFc1BJbTdnaHQzWmM5VVA5ZkNIWTlUOTNvTFhydDZv?oc=5",
-        "domain": "insurancejournal",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T225540Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXlFOEI2VXYxSDFLM29GM09OaVBvaW9uVGNKWm9WLU1BVHlUcWdEdUhUMFBMNVA3YXBIWldITVlrdFVqN0dSeFBGTDNXWFNsdFNRTFl3YXBpVDQ4TTQ4M2h0MjF1ZjF0SU4zLWx5d2xJTkkxLTlETUhNV1RwMEZrQ0dkVGdZWXhkUmZuN2JobG5XaGhIV1NUcU5RTXdON2pqSlVCdDJn?oc=5",
         "domain": "helpnetsecurity",
         "language": "",
         "tone": 0,
         "seendate": "20261216T150535Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUdSUEZvZUUzaDQ4LUtXTlNvRkM3Vll4NEJFRHJucHR6RkVJdU5lY2dHRkZBdUJsU0REbm9WbDFyTUtzX1M3MFlIbHVIZjBabFJsNDJMVVdnSzQxS19rM2dHRzBXRTk2R2RzSzl2OEt3QnhTcU9hLUh4a3lBS2E5YVZnVkhEeE1KZ2l3NksxZw?oc=5",
+        "domain": "cyberscoop",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T175108Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Duke University online services down amid cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRDQ0SGUwNFA5di14WWVaOVhqMmpyQkJrMTZqQ0JHZ2VwX1JabnYxY0xTZFp0c2Z6eXljUHhsdWxKTFp3RXl2S2tFTlB1cGNCXzluZkdmOVRfZHRCUkMxdjdFUzBiY1pjRk8zaUN2M0VuS1ZzLXM5Y0xBNm1DRFo1SnpHZy04M1k?oc=5",
+        "domain": "wral",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T065841Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Australian retailers Kmart, Aldi disclose cyberattacks",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261219T112002Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmdLNE5OZUhIWUFEaHY0cTFkNnNON1NXSzdNaXhDZzItNGNOQnNfUEZHa2xackhKaU45cFhIcEJ4TnVZeE1jSWE0MGVRaERsRGVidy1hakZZa1YzOVBYQVhMMlN6Q0g3SzFEVE1vdUc0Q0VUOTA5S05Tb1laN0d1clpoVkZ4NHlxMnZpbjVRQkRrRk13YzBQYUNwM2FCbnJ5cWRveXQyMFA3cms?oc=5",
+        "domain": "bleepingcomputer",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T153647Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcV80T3Y5NXZfTWczZF9vZXFjYzRUc29JLWZtZEZsUEZoS2hMUHVoR3c5alg5WnNaWDE3eE05d2Jfd2p0MGo0WkdfVDB0SkwtaVdjMXN2akQ0ajFxaXNnUG9CNWxieG1wcF9XYU1Scml5ZWlQSXMteGM3ek9CM1dCUnJDVktpRzlHdXlSSkFpeWNHblV0blYtcHBjZmhDUQ?oc=5",
+        "domain": "theguardian",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261219T170900Z",
         "source": "GoogleNews"
       }
     ]
@@ -36418,30 +36450,21 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Cyberattack targets Libya’s government websites, disrupts services",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0VWQkM0azlmaENRWncwRFcyc0E1WktqM05fY2V2MW5uNFVRcm5vNkpRcnVod1I5ZzB4dzJUUkZEN0p3d1pQcWtMTTJEa0VpRWZYcmNWWHJ1RUJOQk5GUy1ZMFU0UnE4cTlhOXBlUHdXeUVxSEE2bXYzbi04STBjUVUzR3RKR2NJb21Hd2hsRjFVY1ZaeHNqNEY1TWd1ZU9PTm1IQU1kREVLUdIBrwFBVV95cUxOcU9nQjdQRVVoSmNoUUs5a0ZQTkNWVFFvd3NOQkZ4aVFuaUdOZ3hfdmV2YjNacHRobkhWWjhBSnlJUkV2SHVtWnZMT2N0Y0lFREFKN1ljRmdQNG5JV2xNdTZ3ck9nTWZCWHh2QjBfR0hhWVEwRzR0MFhVVTlJMmRVd0d5ME1rTmZ6Y3p1WUNOVlRuS0VQblIxQVQta3NZZE5MWi03RGtOUTVZVGp6V0ZF?oc=5",
-      "domain": "aljazeera",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261221T004120Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
-      "domain": "cybersecuritydive",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261215T173926Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "ReEmployCT Cyberattack Recovery",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
       "domain": "ct.gov-connecticutsofficialstatewebsite.gov",
       "language": "",
       "tone": 0,
       "seendate": "20261216T012707Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Cyberattack targets Libya’s government websites, disrupts services",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0VWQkM0azlmaENRWncwRFcyc0E1WktqM05fY2V2MW5uNFVRcm5vNkpRcnVod1I5ZzB4dzJUUkZEN0p3d1pQcWtMTTJEa0VpRWZYcmNWWHJ1RUJOQk5GUy1ZMFU0UnE4cTlhOXBlUHdXeUVxSEE2bXYzbi04STBjUVUzR3RKR2NJb21Hd2hsRjFVY1ZaeHNqNEY1TWd1ZU9PTm1IQU1kREVLUdIBrwFBVV95cUxOcU9nQjdQRVVoSmNoUUs5a0ZQTkNWVFFvd3NOQkZ4aVFuaUdOZ3hfdmV2YjNacHRobkhWWjhBSnlJUkV2SHVtWnZMT2N0Y0lFREFKN1ljRmdQNG5JV2xNdTZ3ck9nTWZCWHh2QjBfR0hhWVEwRzR0MFhVVTlJMmRVd0d5ME1rTmZ6Y3p1WUNOVlRuS0VQblIxQVQta3NZZE5MWi03RGtOUTVZVGp6V0ZF?oc=5",
+      "domain": "aljazeera",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261221T004120Z",
       "source": "GoogleNews"
     },
     {
@@ -36463,6 +36486,15 @@
       "source": "GoogleNews"
     },
     {
+      "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWZpUUlEYzR4N3IyLU1XMF8tbUQxQk1QR2JLbXJocUkycGZ2X2Nqcy13azFORjFzM2I3cjZMSUVrWW41SWxzbVVkQW50TFZYN3Z3MS1halJla1hmMDNYUlVOcWJRR1FyWGZmQlVsYklBVGVDYjctaWlvMW9GZmhFc01WNWxOQ1ZwelRaSGxvb0JQZ1JOTTFaYklSLWJYSHROZ21raWdfRVlsUXJldHc?oc=5",
+      "domain": "cybersecuritydive",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261217T170432Z",
+      "source": "GoogleNews"
+    },
+    {
       "title": "A cyberattack seized the City of Omaha. Experts say they’re increasingly common.",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmtKZDg1UHR5NksyQl82bDZ3eVEyTTBmY0VjUHhiZXhZWndvdktaVGZycllkWGxHZVBScGtNekdNMkVjMG42Qy1BZi1fd1RKTVRDdkxUT3F4c0JLSnpkb1c4NGVpUXloQUNPODBmaGJURFJNSy0zNGwxQXF0UmExeFFEc1pjSHRnVEJSVDIwNTBRRVozNms1VEhLOElyUkFQWmJlOVp6RERIWGtMOE40RWhNbU0tOXJCOUpCZHF0cW1KLTI4VmRkY0g0ZUU?oc=5",
       "domain": "nebraskapublicmedia",
@@ -36478,15 +36510,6 @@
       "language": "",
       "tone": 0,
       "seendate": "20261216T204700Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Brunello Cucinelli Hit by Possible Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbm1lVUlZc2JVeWp4OS0wSjBnUVdBdVd5VTlMRnBUaC1IOGVhMkhZRWsyQ2w4dEVwT1lBVVdGbFlNejN3RHRCcDJFcjhoTENybGdCcXFBVFA0VnNGRGNxelE4VElCX1ZKdE4xWDRtd2tuYkd1azZzUkpHTEtBZlBBR05pdEtwcUJtbVhHNEl2TUdTcGx3UHc?oc=5",
-      "domain": "wsj",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261216T134400Z",
       "source": "GoogleNews"
     },
     {
@@ -36508,15 +36531,6 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Nestlé hit with lawsuit as cyberattack fallout escalates",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMmtnSWp0RmN1aVkySWkxLVdHMXltbmF5dEp6WTB2ZXpHOUxTNmxYRTcta2FfVmZvbjduMkpobTRucS1mSXF3TTJsbTBYLVh6eVhtb29Yd2dTNkpILTJZMjgyc0tUQ2xtT2lKdHFDZG45dzZKRXFpNE04RldGUmZ3WXllU0JqZ0VpVG5zWG5PTVRSOTRCSTdSV3JHcE5oeE5iVWtna3lCN2N6NmFEREw5dVFRZw?oc=5",
-      "domain": "foodnavigator.com",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261216T095055Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0gtMF9tTkRxQ2VSbl9yWXQ0aHE5NVE1UTZaTzdKRFIwUDhMT0lYb00wODlBTVFYVXgtVzZtMnE1Zjc4U3VkZno2OWpBUUE3YndlR1ZOWVk4WmlQUFhwbFZrY1A5RnNkakFNUTh4X2lZRlpBbTNKbkpEeEVzY0R2UXNyTFl6TUwzTFh2ZW9waFhJbDJYNzhULWlocDBZNTZENjVN?oc=5",
       "domain": "rapid7",
@@ -36524,15 +36538,33 @@
       "tone": 0,
       "seendate": "20261216T173358Z",
       "source": "GoogleNews"
+    },
+    {
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdFpKMHZpZUszc2ZKWGxsLVRYOW85WHVsa2dfdHZMSEROSHloZ2RLbm1ReHhtNHU2aGVlLUtiaVVKNWQyWjRkYXlSMDNaX3c1SEhFdmlKUFBIbFYyMTgwUVdIU2hrcDM5Y21Bb21nOTh5MlZYTXdiNkVaZWNGRTZ2bDBYajZtRFY4SGJ0RkFTQ1BVZ9IBlwFBVV95cUxQMWZxOGxVSTFmbVAwRW11TGw3Wl91dWRwU0V3c3VVUE1TUm8wdl9pcVpWTnB2V1RrcHpQejlRTWRCaEMzRWpRcU1SbVZya1FYLW1LZU1mUzF5RWlhR1g2T3dtQnd1QkdRWFI2NWFWYWVycGdRSzB5cGJzYzJaMmY2enJwTHc5NWVfNmUzZ244Y192MEwxUnZj?oc=5",
+      "domain": "securityweek",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261216T142228Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Spain's traffic authority says services hit by cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ19rTXNjVDZJcVVhbHRzS0lZazE1bjZQazh4cDJtZlpzTlBTTGRqSkZ2NzR2M3R6TkNpYWpEVXJDb2hCVXVCZ2pocVNOMTFGUmxKX1pKTENKbU5taWhfOFNQRVFHWlRUTXRHYjk1Q0lwUlFoNmgtUy02OGJhTGc5UGxnNFg1TzR2OEItZjQzVXRYWTJlbEtJRnhsQzdLSFdjeDFJXzNpckRPSS1GSWpnNnVxbnJZYnFQ?oc=5",
+      "domain": "reuters",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261221T170117Z",
+      "source": "GoogleNews"
     }
   ],
   "timeseries": [],
   "llm_summary": "",
   "early_warning": {
-    "issued_at": "2026-12-22T14:39:51.900243+00:00",
+    "issued_at": "2026-12-22T23:35:42.926585+00:00",
     "horizon": "next 30 days",
     "classification": "global-exploitation-pressure-not-organisation-breach-probability",
-    "score": 63.5,
+    "score": 62.8,
     "level": "ELEVATED",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -36541,25 +36573,57 @@
         "id": "kev_addition_pressure",
         "label": "CISA exploited-vulnerability burst",
         "available": true,
-        "score": 90.0,
-        "catalog_count": 1861,
-        "recent_7d_count": 35,
+        "score": 92.0,
+        "catalog_count": 1863,
+        "recent_7d_count": 37,
         "prior_7d_count": 13,
         "baseline_weeks": 26,
         "baseline_weekly_median": 7.0,
-        "anomaly_z": 7.55,
+        "anomaly_z": 8.09,
         "ransomware_known_7d": 0,
-        "due_within_7d": 0,
-        "catalog_version": "2026.12.18",
-        "released_at": "2026-12-18T19:46:51.5617Z",
+        "due_within_7d": 2,
+        "catalog_version": "2026.12.22",
+        "released_at": "2026-12-22T17:44:22.387Z",
         "evidence": [
+          {
+            "cveID": "CVE-2026-138442",
+            "vendorProject": "ServiceNow",
+            "product": "ServiceNow AI Platform",
+            "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+            "dateAdded": "2026-12-22",
+            "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+            "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+            "dueDate": "2026-12-25",
+            "knownRansomwareCampaignUse": "Unknown",
+            "notes": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+            "cwes": [
+              "CWE-470"
+            ],
+            "source": "CISA-KEV"
+          },
+          {
+            "cveID": "CVE-2026-145459",
+            "vendorProject": "Apple",
+            "product": "iOS and iPadOS",
+            "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+            "dateAdded": "2026-12-22",
+            "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+            "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+            "dueDate": "2026-12-25",
+            "knownRansomwareCampaignUse": "Unknown",
+            "notes": "https://support.apple.com/en-us/150281 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+            "cwes": [
+              "CWE-89"
+            ],
+            "source": "CISA-KEV"
+          },
           {
             "cveID": "CVE-2026-152070",
             "vendorProject": "Acronis",
             "product": "Acronis Backup",
             "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
             "dateAdded": "2026-12-18",
-            "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+            "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
             "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
             "dueDate": "2027-01-01",
             "knownRansomwareCampaignUse": "Unknown",
@@ -36712,39 +36776,6 @@
               "CWE-78"
             ],
             "source": "CISA-KEV"
-          },
-          {
-            "cveID": "CVE-2026-151754",
-            "vendorProject": "Barracuda Networks",
-            "product": "Email Security Gateway (ESG)",
-            "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-            "dateAdded": "2026-12-17",
-            "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-            "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-            "dueDate": "2026-12-20",
-            "knownRansomwareCampaignUse": "Unknown",
-            "notes": "https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-            "cwes": [
-              "CWE-78",
-              "CWE-306"
-            ],
-            "source": "CISA-KEV"
-          },
-          {
-            "cveID": "CVE-2026-154269",
-            "vendorProject": "Drupal",
-            "product": "Core",
-            "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
-            "dateAdded": "2026-12-17",
-            "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-            "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-            "dueDate": "2026-12-20",
-            "knownRansomwareCampaignUse": "Unknown",
-            "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-            "cwes": [
-              "CWE-862"
-            ],
-            "source": "CISA-KEV"
           }
         ],
         "retained": false
@@ -36877,10 +36908,10 @@
         "id": "exploit_narrative_pressure",
         "label": "Cross-source exploit precursor language",
         "available": true,
-        "score": 55.0,
+        "score": 49.0,
         "events_considered": 50,
-        "matched_event_count": 7,
-        "matched_share": 0.14,
+        "matched_event_count": 5,
+        "matched_share": 0.1,
         "independent_sources": 29,
         "unique_cves": 7,
         "cross_source_baskets": 2,
@@ -36902,7 +36933,7 @@
           },
           {
             "id": "campaign_shift",
-            "independent_sources": 4,
+            "independent_sources": 2,
             "cross_source_confirmed": true
           }
         ],
@@ -36912,19 +36943,6 @@
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5",
             "source": "bleepingcomputer",
             "observed_at": "20261216T082914Z",
-            "baskets": [
-              "campaign_shift"
-            ],
-            "terms": [
-              "ransomware"
-            ],
-            "cves": []
-          },
-          {
-            "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
-            "source": "cybersecuritydive",
-            "observed_at": "20261215T173926Z",
             "baskets": [
               "campaign_shift"
             ],
@@ -36960,19 +36978,6 @@
             "cves": [
               "CVE-2026-143945"
             ]
-          },
-          {
-            "title": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTJiLXA1eHNOOW9BdjRvYS15SWE0OVVGbUlWSkdGeW5ERHBEZ3p5TUZXVG5UYjVwajJlZmRPbUNoWWpLd2pST2RPWjVOaGFJQ1pJTVEyeGVocExiUWR3aWJqMWZhVHBLaEYyT29DMUJIQjdJVF80Y3J3TDZBcEt0VUdZUGdTbmJqOFZraHNLdTJoajBfMUM2VHB0LXhwRG9HU0lFTVJ3am9ibVcwdHdQWnJZYw?oc=5",
-            "source": "csoonline",
-            "observed_at": "20261215T190953Z",
-            "baskets": [
-              "campaign_shift"
-            ],
-            "terms": [
-              "ransomware"
-            ],
-            "cves": []
           },
           {
             "title": "Cisco ASA and FTD vulnerability (CVE-2026-131524) in active exploitation",
@@ -37019,29 +37024,19 @@
       {
         "id": "kev_addition_pressure",
         "title": "CISA exploited-vulnerability burst",
-        "score": 90.0,
+        "score": 92.0,
         "level": "SEVERE",
         "why": "CISA additions are elevated against the previous 26 weekly windows."
       },
       {
         "id": "exploit_narrative_pressure",
         "title": "Cross-source exploit precursor language",
-        "score": 55.0,
-        "level": "ELEVATED",
+        "score": 49.0,
+        "level": "WATCH",
         "why": "Weaponization or exploitation language is confirmed across distinct named sources."
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-10T13:06:21.109410+00:00",
-        "score": 48.0,
-        "level": "WATCH",
-        "components": {
-          "kev_addition_pressure": 50.0,
-          "epss_frontier_momentum": 25.0,
-          "exploit_narrative_pressure": 57.0
-        }
-      },
       {
         "timestamp": "2026-10-10T22:01:50.596866+00:00",
         "score": 48.2,
@@ -38831,10 +38826,20 @@
           "epss_frontier_momentum": 25.1,
           "exploit_narrative_pressure": 55.0
         }
+      },
+      {
+        "timestamp": "2026-12-22T23:35:42.926585+00:00",
+        "score": 62.8,
+        "level": "ELEVATED",
+        "components": {
+          "kev_addition_pressure": 92.0,
+          "epss_frontier_momentum": 25.1,
+          "exploit_narrative_pressure": 49.0
+        }
       }
     ],
     "data_health": {
-      "cisa_catalog_count": 1861,
+      "cisa_catalog_count": 1863,
       "epss_frontier_count": 40,
       "epss_timeseries_count": 40,
       "news_events_considered": 50,
